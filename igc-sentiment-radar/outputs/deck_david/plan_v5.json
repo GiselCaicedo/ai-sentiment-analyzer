@@ -1,0 +1,220 @@
+{
+  "biblioteca": "~/deckkit/plantillas",
+  "base": "propias/PRISM_2.0_Proposal.pptx",
+  "cambiar_fuentes": {
+    "Montserrat": "Inter",
+    "Montserrat Medium": "Inter",
+    "Roboto": "Inter",
+    "Fira Sans": "Inter"
+  },
+  "credito": "Templates: Slidesgo (Freepik). Data: 186 public IGC comments (Sep 28 - Nov 5, 2026), yfinance, IGC email metrics. Mockup: GPT.",
+  "slides": [
+    {
+      "slide": 1,
+      "titulo": "Investor Radar",
+      "textos": {
+        "52": "Counting people, not posts, in IGC's investor conversation",
+        "55": "Product proposal · December 2026"
+      },
+      "borrar": [
+        53,
+        54
+      ],
+      "notas": "Thesis: in a small cap, a handful of accounts can define 'market sentiment'. Measuring it by people, with the why and the evidence, helps IGC before the CALMA readout and is a gap no audience tool sells for retail holders."
+    },
+    {
+      "plantilla": "slidesgo/Timeline Infographics by Slidesgo.pptx",
+      "slide": 9,
+      "titulo": "Two people wrote 45 of IGC's 56 negative comments",
+      "textos": {
+        "481": "Negative",
+        "482": "45 of 56 bearish comments come from 2 authors",
+        "483": "Author A: 34 (Yahoo)",
+        "485": "Author C: 11",
+        "497": "80%",
+        "498": "from 2 people",
+        "521": "All posts",
+        "522": "One person wrote 43 of the 186 comments",
+        "523": "Score, all posts: −2.8",
+        "525": "Without those 2: +63.3",
+        "537": "23%",
+        "538": "from 1 person",
+        "501": "People",
+        "502": "20 of the 30 authors with a view lean bullish",
+        "503": "One vote each: +33.3",
+        "505": "Weighted: +37.8",
+        "517": "67%",
+        "518": "lean bullish"
+      },
+      "borrar": [
+        480,
+        487,
+        489,
+        491,
+        488,
+        490,
+        492,
+        527,
+        529,
+        531,
+        528,
+        530,
+        532,
+        507,
+        509,
+        511,
+        508,
+        510,
+        512
+      ],
+      "notas": "Source: outputs/metrics.json. Net score = (bullish - bearish) / (bullish + bearish) x 100. -2.8 with all 186 comments; +63.3 without the 2 authors (n=130); +33.3 one vote per author (n=60 authors); +37.8 weighting each author by 1/comments. Rings drawn to the real percentages. Labels: LLM (Claude Sentiment), not yet human-validated."
+    },
+    {
+      "plantilla": "slidesgo/List Infographics by Slidesgo.pptx",
+      "slide": 3,
+      "titulo": "Investors doubt insiders and cash, not the drug",
+      "textos": {
+        "136": "CALMA trial",
+        "138": "33 comments: 15 bullish, 3 bearish. The trial is what people like.",
+        "146": "Insiders",
+        "148": "12 comments, 10 bearish: share deals and no word after Oct 29.",
+        "153": "Cash",
+        "155": "10 comments, 5 bearish, none bullish: runway and new raises.",
+        "160": "Price",
+        "162": "97 comments, half of the talk: the slide from $0.27 to $0.19.",
+        "167": "AI news",
+        "169": "22 mentions, nearly all reposts of PRISM: no opinion either way."
+      },
+      "borrar": [
+        133,
+        135,
+        152,
+        166,
+        145,
+        159,
+        191,
+        192,
+        193,
+        194
+      ],
+      "notas": "Source: outputs/metrics.json (topics_teacher) and labeled_comments.csv. Themes come from the LLM teacher labels. Price: daily close from $0.27 (Sep 28) to $0.19 (Nov 5), yfinance. AI mentions: 23 comments mention AI, 22 are neutral reposts."
+    },
+    {
+      "slide": 6,
+      "titulo": "PRISM: 21 reposts, but only 2 of 30 investors discussed it",
+      "borrar": [
+        493,
+        494,
+        495,
+        496,
+        497,
+        498,
+        499,
+        500
+      ],
+      "notas": "Concept mockup generated with GPT from the real figures in outputs/release_impact.json; the price lines are illustrative. PRISM: 21 reposts by 18 accounts, net -68, price -10.7% in 3 days. CALMA enrollment: 3 reposts, net +40. Patent: only day 0 of data. Three releases are an illustration, not a pattern."
+    },
+    {
+      "slide": 6,
+      "titulo": "When investors ask IGC to speak, IR knows that day",
+      "borrar": [
+        493,
+        494,
+        495,
+        496,
+        497,
+        498,
+        499,
+        500
+      ],
+      "notas": "Real screen from the working prototype. Day-level replay with one fixed rule: it fires on 2 of 34 days (Oct 13, Oct 29). Oct 29: 35 organic comments, 14x the baseline, 21 authors, 5 asked the company to respond, same text on two platforms, intraday low $0.08. Data has dates, not times; threshold set with this data, needs validation."
+    },
+    {
+      "plantilla": "slidesgo/List Infographics by Slidesgo.pptx",
+      "slide": 17,
+      "titulo": "Companies pay to hear institutions, not retail holders",
+      "textos": {
+        "1131": "Why companies pay",
+        "1132": "To hear the market's real view before it shows up in the price: no surprises before a catalyst, a financing or a vote.",
+        "1133": "Small-cap reality",
+        "1134": [
+          "Retail holders dominate",
+          "Quorum is hard without them",
+          "Institutional tools miss them"
+        ],
+        "1116": "Retail insight",
+        "1117": "Who drives it and why, daily",
+        "1119": "Perception study",
+        "1120": "Why institutions think it",
+        "1122": "IR platforms",
+        "1123": "Institutional owners, targeting",
+        "1125": "Social listening",
+        "1126": "Volume, reach, sentiment"
+      },
+      "tamanos": {
+        "1116": 13,
+        "1119": 13,
+        "1122": 13,
+        "1125": 13,
+        "1117": 11,
+        "1120": 11,
+        "1123": 11,
+        "1126": 11
+      },
+      "borrar": [
+        1081
+      ],
+      "notas": "Bottom to top: what everyone sells to what nobody sells. Social listening (Meltwater, Cision): volume, reach, tone. IR platforms (Q4: institutional ownership, targeting; 2,600+ companies per its site). Perception studies: outside interviews with investors, 1-3 months; one UK example ~GBP 120k a year incl. other IR services (vendor sources). Small caps: retail-heavy registers struggle to reach quorum (Goodwin, Cooley, Columbia CLS Blue Sky 2025). 'Nobody sells it' is based on public material: to confirm in demos."
+    },
+    {
+      "plantilla": "slidesgo/List Infographics by Slidesgo.pptx",
+      "slide": 6,
+      "titulo": "Every day, the radar informs and a person decides",
+      "textos": {
+        "495": "Collect",
+        "496": "Newswire pickup, email stats, StockTwits, Yahoo, X and price.",
+        "500": "Understand",
+        "501": "Theme, doubt and the exact quote, counted per person.",
+        "505": "A person decides",
+        "506": "07:00 digest to PR; alerts to IR and counsel.",
+        "510": "Learn",
+        "511": "Each release scorecard shapes the next message.",
+        "532": "Every morning",
+        "534": "Every post",
+        "536": "Never posts",
+        "538": "Every release"
+      },
+      "borrar": [
+        493
+      ],
+      "notas": "Guardrails: the system never posts or replies; material news only through filings and press releases (Reg FD); NYSE American 401(d) statements are decided by IR and counsel; possible adverse-event language about IGC-AD1 goes to the safety team (confirm obligations with regulatory counsel). AI stack: LLM labeler with verified evidence; FinBERT, RoBERTa-StockTwits, hedge and irony models compared; own Qwen 1.5B + LoRA model trained on a laptop GPU: 58.1% vs 47.8% for FinBERT on 186 held-out comments."
+    },
+    {
+      "plantilla": "slidesgo/Timeline Infographics by Slidesgo.pptx",
+      "slide": 11,
+      "titulo": "Pilot with IGC before CALMA, then sell to small caps",
+      "textos": {
+        "645": "Left: the IGC pilot before the CALMA readout. Right: the path to a product. Later dates and price to confirm.",
+        "664": "Approve",
+        "663": "David approves the pilot; the 07:00 digest starts.",
+        "665": "Dec",
+        "648": "War room",
+        "647": "Live investor questions to IR on readout day.",
+        "649": "CALMA",
+        "660": "Prove",
+        "659": "Scorecards on 3+ releases; PR checks labels.",
+        "661": "Q1 '27",
+        "652": "Pilot",
+        "651": "2-3 retail-heavy small caps, paid pilot.",
+        "653": "Q2 '27",
+        "656": "Sell",
+        "655": "Subscription for small-cap IR teams.",
+        "657": "Goal"
+      },
+      "borrar": [
+        643
+      ],
+      "notas": "CALMA topline is expected December 2026 or January 2027. Needs: StockTwits data license, ACCESS Newswire pickup reports, 2 h a week from PR to check labels. Pricing and demand not validated. The ask: approve the pilot and data access; go/no-go after the readout."
+    }
+  ]
+}

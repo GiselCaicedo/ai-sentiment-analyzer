@@ -1,6 +1,6 @@
-# data and results stay local (real usernames, internal metrics)
-data/
-outputs/
-.venv*/
+.venv-gpu/
 __pycache__/
-.env
+# contains real usernames; not for distribution
+data/interim/
+# LoRA checkpoints (large)
+outputs/sft/stage*/

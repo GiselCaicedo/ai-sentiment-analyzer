@@ -1,0 +1,734 @@
+{
+  "n_comments": 186,
+  "n_authors": 60,
+  "date_min": "2026-09-28",
+  "date_max": "2026-11-05",
+  "by_medium": {
+    "StockTwits": 103,
+    "Yahoo Finance": 60,
+    "X": 22,
+    "Reddit": 1
+  },
+  "top2_bearish_authors_anon": [
+    "Author A",
+    "Author C"
+  ],
+  "verified": {
+    "bearish_total": 56,
+    "bearish_from_top2": 45,
+    "stocktwits_bullish_tag": 54,
+    "stocktwits_bullish_tag_neutral_text": 20,
+    "ai_mentions": 23,
+    "ai_mentions_neutral": 22,
+    "teacher_vs_claude_label_agreement": 0.973
+  },
+  "aggregation_claude": {
+    "per_comment": {
+      "score": -2.8,
+      "bull": 53,
+      "bear": 56,
+      "n": 186
+    },
+    "without_top2": {
+      "score": 63.3,
+      "bull": 49,
+      "bear": 11,
+      "n": 130
+    },
+    "one_vote_per_author": {
+      "score": 33.3,
+      "bull": 20,
+      "bear": 10,
+      "n_authors": 60
+    },
+    "weighted_1_over_n": {
+      "score": 37.8,
+      "w_bull": 17.28,
+      "w_bear": 7.8,
+      "n_authors": 60
+    }
+  },
+  "aggregation_teacher": {
+    "per_comment": {
+      "score": -7.0,
+      "bull": 53,
+      "bear": 61,
+      "n": 186
+    },
+    "without_top2": {
+      "score": 53.1,
+      "bull": 49,
+      "bear": 15,
+      "n": 130
+    },
+    "one_vote_per_author": {
+      "score": 29.0,
+      "bull": 20,
+      "bear": 11,
+      "n_authors": 60
+    },
+    "weighted_1_over_n": {
+      "score": 34.5,
+      "w_bull": 17.28,
+      "w_bear": 8.41,
+      "n_authors": 60
+    }
+  },
+  "top_authors": [
+    {
+      "author": "Author A",
+      "n": 43,
+      "mediums": "Yahoo Finance",
+      "bull": 4,
+      "bear": 34,
+      "neutral": 5,
+      "score_claude": -78.9,
+      "score_teacher": -79.5,
+      "mean_polarity": -0.77,
+      "share_of_all": 23.1
+    },
+    {
+      "author": "Author B",
+      "n": 22,
+      "mediums": "StockTwits",
+      "bull": 16,
+      "bear": 0,
+      "neutral": 6,
+      "score_claude": 100.0,
+      "score_teacher": 77.8,
+      "mean_polarity": 0.91,
+      "share_of_all": 11.8
+    },
+    {
+      "author": "Author C",
+      "n": 13,
+      "mediums": "StockTwits",
+      "bull": 0,
+      "bear": 11,
+      "neutral": 2,
+      "score_claude": -100.0,
+      "score_teacher": -100.0,
+      "mean_polarity": -1.31,
+      "share_of_all": 7.0
+    },
+    {
+      "author": "Author D",
+      "n": 8,
+      "mediums": "StockTwits",
+      "bull": 3,
+      "bear": 0,
+      "neutral": 5,
+      "score_claude": 100.0,
+      "score_teacher": 100.0,
+      "mean_polarity": 0.38,
+      "share_of_all": 4.3
+    },
+    {
+      "author": "Author E",
+      "n": 8,
+      "mediums": "StockTwits",
+      "bull": 2,
+      "bear": 3,
+      "neutral": 3,
+      "score_claude": -20.0,
+      "score_teacher": -20.0,
+      "mean_polarity": -0.25,
+      "share_of_all": 4.3
+    },
+    {
+      "author": "Author F",
+      "n": 7,
+      "mediums": "Yahoo Finance",
+      "bull": 0,
+      "bear": 2,
+      "neutral": 5,
+      "score_claude": -100.0,
+      "score_teacher": -100.0,
+      "mean_polarity": -0.29,
+      "share_of_all": 3.8
+    },
+    {
+      "author": "Author G",
+      "n": 6,
+      "mediums": "StockTwits",
+      "bull": 2,
+      "bear": 0,
+      "neutral": 4,
+      "score_claude": 100.0,
+      "score_teacher": 33.3,
+      "mean_polarity": 0.33,
+      "share_of_all": 3.2
+    },
+    {
+      "author": "NewsAndFilings",
+      "n": 5,
+      "mediums": "StockTwits",
+      "bull": 0,
+      "bear": 0,
+      "neutral": 5,
+      "score_claude": null,
+      "score_teacher": null,
+      "mean_polarity": 0.0,
+      "share_of_all": 2.7
+    },
+    {
+      "author": "Author H",
+      "n": 4,
+      "mediums": "StockTwits",
+      "bull": 4,
+      "bear": 0,
+      "neutral": 0,
+      "score_claude": 100.0,
+      "score_teacher": 100.0,
+      "mean_polarity": 1.5,
+      "share_of_all": 2.2
+    },
+    {
+      "author": "Author L",
+      "n": 3,
+      "mediums": "StockTwits",
+      "bull": 0,
+      "bear": 0,
+      "neutral": 3,
+      "score_claude": null,
+      "score_teacher": -100.0,
+      "mean_polarity": -0.33,
+      "share_of_all": 1.6
+    }
+  ],
+  "weekly_claude": [
+    {
+      "week": "2026-09-28",
+      "medium": "StockTwits",
+      "n": 11,
+      "bull": 6,
+      "bear": 0,
+      "score": 100.0
+    },
+    {
+      "week": "2026-09-28",
+      "medium": "X",
+      "n": 2,
+      "bull": 0,
+      "bear": 0,
+      "score": null
+    },
+    {
+      "week": "2026-09-28",
+      "medium": "Yahoo Finance",
+      "n": 6,
+      "bull": 3,
+      "bear": 3,
+      "score": 0.0
+    },
+    {
+      "week": "2026-10-05",
+      "medium": "Yahoo Finance",
+      "n": 8,
+      "bull": 3,
+      "bear": 2,
+      "score": 20.0
+    },
+    {
+      "week": "2026-10-12",
+      "medium": "Reddit",
+      "n": 1,
+      "bull": 0,
+      "bear": 0,
+      "score": null
+    },
+    {
+      "week": "2026-10-12",
+      "medium": "StockTwits",
+      "n": 29,
+      "bull": 4,
+      "bear": 10,
+      "score": -42.9
+    },
+    {
+      "week": "2026-10-12",
+      "medium": "X",
+      "n": 14,
+      "bull": 0,
+      "bear": 0,
+      "score": null
+    },
+    {
+      "week": "2026-10-12",
+      "medium": "Yahoo Finance",
+      "n": 11,
+      "bull": 0,
+      "bear": 6,
+      "score": -100.0
+    },
+    {
+      "week": "2026-10-19",
+      "medium": "StockTwits",
+      "n": 14,
+      "bull": 8,
+      "bear": 0,
+      "score": 100.0
+    },
+    {
+      "week": "2026-10-19",
+      "medium": "X",
+      "n": 2,
+      "bull": 1,
+      "bear": 0,
+      "score": 100.0
+    },
+    {
+      "week": "2026-10-19",
+      "medium": "Yahoo Finance",
+      "n": 8,
+      "bull": 1,
+      "bear": 6,
+      "score": -71.4
+    },
+    {
+      "week": "2026-10-26",
+      "medium": "StockTwits",
+      "n": 41,
+      "bull": 19,
+      "bear": 9,
+      "score": 35.7
+    },
+    {
+      "week": "2026-10-26",
+      "medium": "X",
+      "n": 3,
+      "bull": 1,
+      "bear": 0,
+      "score": 100.0
+    },
+    {
+      "week": "2026-10-26",
+      "medium": "Yahoo Finance",
+      "n": 19,
+      "bull": 1,
+      "bear": 13,
+      "score": -85.7
+    },
+    {
+      "week": "2026-11-02",
+      "medium": "StockTwits",
+      "n": 8,
+      "bull": 5,
+      "bear": 0,
+      "score": 100.0
+    },
+    {
+      "week": "2026-11-02",
+      "medium": "X",
+      "n": 1,
+      "bull": 0,
+      "bear": 0,
+      "score": null
+    },
+    {
+      "week": "2026-11-02",
+      "medium": "Yahoo Finance",
+      "n": 8,
+      "bull": 1,
+      "bear": 7,
+      "score": -75.0
+    },
+    {
+      "week": "2026-09-28",
+      "medium": "All",
+      "n": 19,
+      "bull": 9,
+      "bear": 3,
+      "score": 50.0
+    },
+    {
+      "week": "2026-10-05",
+      "medium": "All",
+      "n": 8,
+      "bull": 3,
+      "bear": 2,
+      "score": 20.0
+    },
+    {
+      "week": "2026-10-12",
+      "medium": "All",
+      "n": 55,
+      "bull": 4,
+      "bear": 16,
+      "score": -60.0
+    },
+    {
+      "week": "2026-10-19",
+      "medium": "All",
+      "n": 24,
+      "bull": 10,
+      "bear": 6,
+      "score": 25.0
+    },
+    {
+      "week": "2026-10-26",
+      "medium": "All",
+      "n": 63,
+      "bull": 21,
+      "bear": 22,
+      "score": -2.3
+    },
+    {
+      "week": "2026-11-02",
+      "medium": "All",
+      "n": 17,
+      "bull": 6,
+      "bear": 7,
+      "score": -7.7
+    }
+  ],
+  "weekly_teacher": [
+    {
+      "week": "2026-09-28",
+      "medium": "StockTwits",
+      "n": 11,
+      "bull": 6,
+      "bear": 0,
+      "score": 100.0
+    },
+    {
+      "week": "2026-09-28",
+      "medium": "X",
+      "n": 2,
+      "bull": 0,
+      "bear": 0,
+      "score": null
+    },
+    {
+      "week": "2026-09-28",
+      "medium": "Yahoo Finance",
+      "n": 6,
+      "bull": 3,
+      "bear": 3,
+      "score": 0.0
+    },
+    {
+      "week": "2026-10-05",
+      "medium": "Yahoo Finance",
+      "n": 8,
+      "bull": 3,
+      "bear": 2,
+      "score": 20.0
+    },
+    {
+      "week": "2026-10-12",
+      "medium": "Reddit",
+      "n": 1,
+      "bull": 0,
+      "bear": 0,
+      "score": null
+    },
+    {
+      "week": "2026-10-12",
+      "medium": "StockTwits",
+      "n": 29,
+      "bull": 4,
+      "bear": 12,
+      "score": -50.0
+    },
+    {
+      "week": "2026-10-12",
+      "medium": "X",
+      "n": 14,
+      "bull": 0,
+      "bear": 0,
+      "score": null
+    },
+    {
+      "week": "2026-10-12",
+      "medium": "Yahoo Finance",
+      "n": 11,
+      "bull": 0,
+      "bear": 7,
+      "score": -100.0
+    },
+    {
+      "week": "2026-10-19",
+      "medium": "StockTwits",
+      "n": 14,
+      "bull": 8,
+      "bear": 0,
+      "score": 100.0
+    },
+    {
+      "week": "2026-10-19",
+      "medium": "X",
+      "n": 2,
+      "bull": 1,
+      "bear": 0,
+      "score": 100.0
+    },
+    {
+      "week": "2026-10-19",
+      "medium": "Yahoo Finance",
+      "n": 8,
+      "bull": 1,
+      "bear": 6,
+      "score": -71.4
+    },
+    {
+      "week": "2026-10-26",
+      "medium": "StockTwits",
+      "n": 41,
+      "bull": 19,
+      "bear": 10,
+      "score": 31.0
+    },
+    {
+      "week": "2026-10-26",
+      "medium": "X",
+      "n": 3,
+      "bull": 1,
+      "bear": 0,
+      "score": 100.0
+    },
+    {
+      "week": "2026-10-26",
+      "medium": "Yahoo Finance",
+      "n": 19,
+      "bull": 1,
+      "bear": 13,
+      "score": -85.7
+    },
+    {
+      "week": "2026-11-02",
+      "medium": "StockTwits",
+      "n": 8,
+      "bull": 5,
+      "bear": 1,
+      "score": 66.7
+    },
+    {
+      "week": "2026-11-02",
+      "medium": "X",
+      "n": 1,
+      "bull": 0,
+      "bear": 0,
+      "score": null
+    },
+    {
+      "week": "2026-11-02",
+      "medium": "Yahoo Finance",
+      "n": 8,
+      "bull": 1,
+      "bear": 7,
+      "score": -75.0
+    },
+    {
+      "week": "2026-09-28",
+      "medium": "All",
+      "n": 19,
+      "bull": 9,
+      "bear": 3,
+      "score": 50.0
+    },
+    {
+      "week": "2026-10-05",
+      "medium": "All",
+      "n": 8,
+      "bull": 3,
+      "bear": 2,
+      "score": 20.0
+    },
+    {
+      "week": "2026-10-12",
+      "medium": "All",
+      "n": 55,
+      "bull": 4,
+      "bear": 19,
+      "score": -65.2
+    },
+    {
+      "week": "2026-10-19",
+      "medium": "All",
+      "n": 24,
+      "bull": 10,
+      "bear": 6,
+      "score": 25.0
+    },
+    {
+      "week": "2026-10-26",
+      "medium": "All",
+      "n": 63,
+      "bull": 21,
+      "bear": 23,
+      "score": -4.5
+    },
+    {
+      "week": "2026-11-02",
+      "medium": "All",
+      "n": 17,
+      "bull": 6,
+      "bear": 8,
+      "score": -14.3
+    }
+  ],
+  "models": {
+    "finbert_tone_vs_claude_sentiment": {
+      "n": 186,
+      "accuracy": 0.478,
+      "f1_macro": 0.408
+    },
+    "roberta_stocktwits_vs_claude_sentiment": {
+      "n": 186,
+      "accuracy": 0.387,
+      "f1_macro": 0.32
+    },
+    "teacher_llm_vs_claude_sentiment": {
+      "n": 186,
+      "accuracy": 0.973,
+      "f1_macro": 0.975
+    },
+    "roberta_stocktwits_vs_claude_sentiment_polar_only": {
+      "n": 109,
+      "accuracy": 0.661
+    },
+    "finbert_tone_vs_teacher": {
+      "n": 186,
+      "accuracy": 0.468,
+      "f1_macro": 0.407
+    },
+    "roberta_stocktwits_vs_teacher": {
+      "n": 186,
+      "accuracy": 0.392,
+      "f1_macro": 0.319
+    },
+    "claude_sentiment_vs_teacher": {
+      "n": 186,
+      "accuracy": 0.973,
+      "f1_macro": 0.975
+    },
+    "roberta_stocktwits_vs_teacher_polar_only": {
+      "n": 114,
+      "accuracy": 0.64
+    },
+    "hedge_vs_teacher": {
+      "n": 186,
+      "teacher_positive": 40,
+      "model_positive": 44,
+      "precision": 0.364,
+      "recall": 0.4,
+      "f1": 0.381
+    },
+    "irony_vs_teacher": {
+      "n": 186,
+      "teacher_positive": 8,
+      "model_positive": 16,
+      "precision": 0.25,
+      "recall": 0.5,
+      "f1": 0.333
+    },
+    "teacher_label_distribution": {
+      "Neutral": 72,
+      "Bearish": 61,
+      "Bullish": 53
+    },
+    "claude_label_distribution": {
+      "Neutral": 77,
+      "Bearish": 56,
+      "Bullish": 53
+    },
+    "finbert_distribution": {
+      "Neutral": 142,
+      "Bullish": 28,
+      "Bearish": 16
+    },
+    "stocktwits_distribution": {
+      "Bullish": 155,
+      "Bearish": 31
+    },
+    "doubt_comments": {
+      "n": 40,
+      "finbert_on_doubt": {
+        "Neutral": 26,
+        "Bearish": 7,
+        "Bullish": 7
+      },
+      "stocktwits_on_doubt": {
+        "Bullish": 33,
+        "Bearish": 7
+      },
+      "hedge_model_flags": 16
+    }
+  },
+  "topics_teacher": [
+    {
+      "tema_name": "AI platforms",
+      "n": 22,
+      "mean_pol": 0.0,
+      "doubt": 0
+    },
+    {
+      "tema_name": "CALMA clinical efficacy",
+      "n": 33,
+      "mean_pol": 0.48,
+      "doubt": 11
+    },
+    {
+      "tema_name": "Cash / dilution",
+      "n": 10,
+      "mean_pol": -0.8,
+      "doubt": 5
+    },
+    {
+      "tema_name": "Management",
+      "n": 12,
+      "mean_pol": -0.92,
+      "doubt": 3
+    },
+    {
+      "tema_name": "Other",
+      "n": 6,
+      "mean_pol": 0.0,
+      "doubt": 0
+    },
+    {
+      "tema_name": "Price / trading",
+      "n": 97,
+      "mean_pol": -0.07,
+      "doubt": 21
+    },
+    {
+      "tema_name": "Regulation / IP / listing",
+      "n": 4,
+      "mean_pol": 0.25,
+      "doubt": 0
+    },
+    {
+      "tema_name": "Safety",
+      "n": 2,
+      "mean_pol": 2.0,
+      "doubt": 0
+    }
+  ],
+  "doubt_counts": {
+    "none": 146,
+    "implicit": 24,
+    "explicit": 16
+  },
+  "irony_count_teacher": 8,
+  "actions": {
+    "none": 158,
+    "clarify": 16,
+    "escalate": 6,
+    "reinforce": 4,
+    "correct": 2
+  },
+  "quien": {
+    "retail": 161,
+    "media": 21,
+    "company": 2,
+    "analyst": 1,
+    "other": 1
+  },
+  "flags": {
+    "no_text": 7,
+    "release_repost": 31,
+    "near_dup": 11
+  }
+}

@@ -1,9 +1,9 @@
-"""The daily product: a short digest for IR / PR built from one day of labeled comments.
+"""The daily product: a short digest for IR / PR (Jennifer) built from one day of labeled comments.
 
     python src/daily_digest.py 2026-10-29 [2026-11-05 ...]
 Output: outputs/digests/<date>.md
 
-Today it runs on the labeled CSV (manual exports). With licensed API access the
+Today it runs on the labeled CSV (manual exports, like Luis's). With licensed API access the
 same function runs every morning on the last 24 h. It never posts or replies anywhere: it is a
 briefing for a person. Usernames are anonymized.
 """

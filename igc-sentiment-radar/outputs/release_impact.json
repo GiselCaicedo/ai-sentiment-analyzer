@@ -1,0 +1,172 @@
+[
+  {
+    "date": "2026-09-28",
+    "title": "CALMA Phase 2 enrollment complete",
+    "email_week": "2026-09-28",
+    "days_covered": 4,
+    "comments": 16,
+    "comments_before": 0,
+    "reposts": 3,
+    "repost_accounts": 3,
+    "repost_mediums": {
+      "X": 2,
+      "StockTwits": 1
+    },
+    "organic": 11,
+    "organic_on_release": 3,
+    "net_score": 40.0,
+    "bull": 7,
+    "bear": 3,
+    "top_author": "Author A",
+    "top_author_n": 4,
+    "doubt": 5,
+    "themes": {
+      "Price / trading": 7,
+      "CALMA clinical efficacy": 3,
+      "Cash / dilution": 1
+    },
+    "asks": 1,
+    "example_ids": [
+      3,
+      10,
+      13
+    ],
+    "price": {
+      "close_before": 0.28,
+      "close_after": 0.27,
+      "change_pct": -3.6,
+      "volume_x_day0": 2.0
+    },
+    "email": [
+      {
+        "audience": "General List",
+        "recipients": 14878,
+        "open_pct": 20.82,
+        "click_pct": 6.39
+      },
+      {
+        "audience": "Institutional Investors",
+        "recipients": 2012,
+        "open_pct": 24.11,
+        "click_pct": 8.45
+      },
+      {
+        "audience": "Influencers",
+        "recipients": 5737,
+        "open_pct": 6.38,
+        "click_pct": 0.12
+      }
+    ]
+  },
+  {
+    "date": "2026-10-13",
+    "title": "PRISM AI platform unveiled",
+    "email_week": "2026-10-12",
+    "days_covered": 4,
+    "comments": 51,
+    "comments_before": 3,
+    "reposts": 21,
+    "repost_accounts": 18,
+    "repost_mediums": {
+      "X": 12,
+      "StockTwits": 8,
+      "Reddit": 1
+    },
+    "organic": 30,
+    "organic_on_release": 2,
+    "net_score": -68.4,
+    "bull": 3,
+    "bear": 16,
+    "top_author": "Author C",
+    "top_author_n": 9,
+    "doubt": 6,
+    "themes": {
+      "Price / trading": 20,
+      "CALMA clinical efficacy": 5,
+      "Cash / dilution": 2
+    },
+    "asks": 4,
+    "example_ids": [
+      36,
+      42,
+      69
+    ],
+    "price": {
+      "close_before": 0.28,
+      "close_after": 0.25,
+      "change_pct": -10.7,
+      "volume_x_day0": 0.7
+    },
+    "email": [
+      {
+        "audience": "Good General Audience",
+        "recipients": 2797,
+        "open_pct": 14.62,
+        "click_pct": 1.54
+      },
+      {
+        "audience": "Bad General Audience",
+        "recipients": 10603,
+        "open_pct": 13.38,
+        "click_pct": 5.4
+      },
+      {
+        "audience": "Top General Audience",
+        "recipients": 1286,
+        "open_pct": 43.93,
+        "click_pct": 1.79
+      },
+      {
+        "audience": "Institutional Investors",
+        "recipients": 1994,
+        "open_pct": 18.0,
+        "click_pct": 5.77
+      },
+      {
+        "audience": "Influencers",
+        "recipients": 5725,
+        "open_pct": 4.93,
+        "click_pct": 0.05
+      }
+    ]
+  },
+  {
+    "date": "2026-11-05",
+    "title": "Canadian patent for IGC-AD1",
+    "email_week": null,
+    "days_covered": 1,
+    "comments": 7,
+    "comments_before": 12,
+    "reposts": 1,
+    "repost_accounts": 1,
+    "repost_mediums": {
+      "StockTwits": 1
+    },
+    "organic": 6,
+    "organic_on_release": 2,
+    "net_score": -20.0,
+    "bull": 2,
+    "bear": 3,
+    "top_author": "Author A",
+    "top_author_n": 4,
+    "doubt": 1,
+    "themes": {
+      "Price / trading": 4,
+      "Regulation / IP / listing": 1,
+      "Management": 1
+    },
+    "asks": 1,
+    "example_ids": [
+      180,
+      183,
+      185
+    ],
+    "price": {
+      "close_before": 0.2,
+      "close_after": 0.2,
+      "change_pct": 0.0,
+      "volume_x_day0": 2.0
+    },
+    "email": []
+  }
+]

@@ -1,0 +1,23 @@
+`torch_dtype` is deprecated! Use `dtype` instead!
+C:\Users\gdani\OneDrive\Documentos\igc\ai-sentiment-analyzer\.venv-gpu\Lib\site-packages\peft\import_utils.py:52: FutureWarning: Support for Transformers < 5.6 is deprecated in PEFT and will be removed in the next release, v1.0. You have Transformers 4.57.6. Please upgrade to Transformers >= 5.6.
+  warnings.warn(
+The following generation flags are not valid and may be ignored: ['temperature', 'top_p', 'top_k']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+{
+ "model": "stage1",
+ "base": "Qwen/Qwen2.5-1.5B-Instruct",
+ "vs_claude_sentiment": {
+  "n": 186,
+  "accuracy": 0.581,
+  "f1_macro": 0.582
+ },
+ "vs_teacher": {
+  "n": 186,
+  "accuracy": 0.591,
+  "f1_macro": 0.593
+ },
+ "pred_distribution": {
+  "Bullish": 81,
+  "Neutral": 62,
+  "Bearish": 43
+ }
+}

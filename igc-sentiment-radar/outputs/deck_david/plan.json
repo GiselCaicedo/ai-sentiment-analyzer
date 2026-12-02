@@ -1,0 +1,212 @@
+{
+  "biblioteca": "~/deckkit/plantillas",
+  "base": "slidesgo/Ultimate Business Loan Spreadsheets Infographics by Slidesgo.pptx",
+  "paleta": [
+    "191585",
+    "D9303A",
+    "5C2299",
+    "B72633",
+    "ACACC6",
+    "767676"
+  ],
+  "cambiar_fuentes": {
+    "Fira Sans Extra Condensed": "Arial",
+    "Roboto": "Arial"
+  },
+  "credito": "Plantillas: Slidesgo (Freepik). Datos: 186 comentarios públicos, 28-sep a 5-nov-2026; yfinance; métricas de correo de IGC.",
+  "slides": [
+    {
+      "slide": 1,
+      "titulo": "Contar personas, no posts: un radar de inversionistas para IGC",
+      "textos": {
+        "47": "Hallazgos, modelo y plan · Para David · 2-dic-2026"
+      },
+      "borrar": [
+        48
+      ],
+      "notas": "Tesis: en acciones pequeñas, unas pocas cuentas definen el 'sentimiento'. Medirlo bien sirve a IGC hoy y es un hueco que las herramientas de audiencia no cubren. Fuente general: reporte outputs/report.html y PROGRESS.md."
+    },
+    {
+      "slide": 28,
+      "titulo": "Dos personas escriben 45 de los 56 comentarios negativos sobre IGC",
+      "textos": {
+        "798": "80 %",
+        "796": "De lo negativo",
+        "797": "Lo escriben 2 autores",
+        "794": "23 %",
+        "792": "De todo",
+        "793": "Lo escribió una persona",
+        "790": "67 %",
+        "788": "De las personas",
+        "789": "Son alcistas (20 de 30)"
+      },
+      "borrar": [
+        815
+      ],
+      "notas": "Fuente: outputs/metrics.json (verified, aggregation_claude, top_authors). Puntaje neto (alcistas - bajistas)/(alcistas + bajistas) x 100: -2,8 con los 186 comentarios; +63,3 sin esos 2 autores (n=130); +33,3 con un voto por autor (n=60 autores). Etiquetas: Claude Sentiment (LLM, sin validación humana todavía)."
+    },
+    {
+      "slide": 24,
+      "titulo": "PRISM fue el comunicado más repetido, pero casi nadie lo discutió",
+      "notas": "Fuente: outputs/release_impact.json. Ventana: día del comunicado + 3 días. El 5-nov solo tiene el día 0 (los datos terminan ese día) y no hay datos de correo. Tres comunicados son una ilustración, no un patrón. Mensaje: difusión no es conversación; CALMA es la historia que mueve a los inversionistas.",
+      "borrar": [
+        663
+      ]
+    },
+    {
+      "slide": 15,
+      "titulo": "El 29 de octubre el radar habría alertado: 14 veces lo normal",
+      "notas": "Fuente: outputs/early_warning.json y outputs/digests/2026-10-29.md. Es una repetición por día (los datos no tienen hora). La regla dispara en 2 de 34 días (13-oct y 29-oct). El umbral de volumen mínimo se fijó viendo estos datos: es ilustración, no detector validado. Precio: yfinance (mínimo intradía $0,08)."
+    },
+    {
+      "plantilla": "slidesgo/List Infographics by Slidesgo.pptx",
+      "slide": 16,
+      "titulo": "El radar contesta cuatro preguntas que un medidor genérico no",
+      "textos": {
+        "1022": "Pregunta",
+        "1023": "¿Lo negativo es el mercado o pocas cuentas?",
+        "1024": "Respuesta",
+        "1025": "Cuenta personas: un voto por autor",
+        "1027": "Pregunta",
+        "1028": "¿Qué duda tienen y sobre qué tema?",
+        "1029": "Respuesta",
+        "1030": "Tema, duda y la frase exacta de evidencia",
+        "1032": "Pregunta",
+        "1033": "¿Qué logró cada comunicado?",
+        "1034": "Respuesta",
+        "1035": "Tarjeta a 72 h: newswire, correo, redes, precio",
+        "1037": "Pregunta",
+        "1038": "¿Quién tiene que actuar?",
+        "1039": "Respuesta",
+        "1040": "Avisa a PR, IR y legal o seguridad"
+      },
+      "borrar": [
+        1013
+      ],
+      "notas": "Lo que ofrece el modelo frente a un análisis de sentimiento genérico (positivo/neutral/negativo). La evidencia es una subcadena exacta del comentario, verificada por código. Seguridad = posible lenguaje de eventos adversos sobre IGC-AD1, que va al equipo de seguridad, no a IR."
+    },
+    {
+      "slide": 13,
+      "titulo": "El trabajo de IA combina un LLM etiquetador, modelos abiertos y uno propio",
+      "textos": {
+        "364": "Datos",
+        "365": "186 comentarios, precio, correos y eventos",
+        "369": "LLM etiquetador",
+        "370": "7 campos y evidencia verificada",
+        "374": "Modelos",
+        "375": "FinBERT, StockTwits, duda e ironía",
+        "379": "Agregación",
+        "380": "Por autor, temas, cambios y alerta diaria"
+      },
+      "notas": "Pipeline reproducible: python src/run_all.py. 1) Datos: CSV de Luis (StockTwits 103, Yahoo 60, X 22, Reddit 1), yfinance, email_metrics.csv. 2) LLM profesor: tema, quién habla, polaridad -2..+2, duda, ironía, evidencia, acción sugerida; 0 etiquetas inválidas. 3) Hugging Face: finbert-tone, roberta-stocktwits, BERTweet-Hedge, twitter-roberta-irony. 4) Agregación por autor, BERTopic, ruptures (puntos de cambio), regla de alerta y resumen diario. Las etiquetas de esta noche las escribió Claude Code (no había clave de API).",
+      "borrar": [
+        390,
+        399,
+        405,
+        415
+      ]
+    },
+    {
+      "slide": 7,
+      "titulo": "Un modelo propio entrenado en nuestra GPU ya supera al estándar financiero",
+      "textos": {
+        "256": "FinBERT",
+        "257": "Estándar de 3 clases",
+        "260": "Qwen 1.5B base",
+        "261": "Abierto y local",
+        "264": "Qwen + LoRA",
+        "265": "1 época en RTX 3060",
+        "268": "48 %",
+        "269": "55 %",
+        "270": "58 %",
+        "254": "Exactitud frente a las etiquetas del LLM en 186 comentarios que el modelo nunca vio al entrenar"
+      },
+      "borrar": [
+        271,
+        267
+      ],
+      "notas": "Fuente: outputs/metrics.json (FinBERT 47,8 %, F1 0,41) y outputs/sft/eval_summary.json (base 54,8 %, F1 0,52; LoRA 58,1 %, F1 0,58). Entrenamiento: FinGPT/fingpt-sentiment-train, 76.772 ejemplos. Error principal: llama alcistas a reposts neutrales (31 de 77). Siguiente paso: entrenar con comentarios de IGC revisados por una persona. Se evaluó una sola vez."
+    },
+    {
+      "slide": 9,
+      "titulo": "En acciones pequeñas, pocas cuentas deforman el sentimiento y nadie lo mide",
+      "notas": "Dolor comercial: las small caps tienen una base de accionistas minoristas, equipos de IR de 1-2 personas y conversación de bajo volumen, donde unas pocas cuentas dominan. Las herramientas de audiencia (Meltwater, Cision, Muck Rack) cuentan menciones y sentimiento; los datos de StockTwits se venden por API. 'No visto' = no aparece en el material público que revisamos (blogs de los propios proveedores y notas de prensa): POR CONFIRMAR en demos antes de afirmarlo afuera. Precios de las herramientas: por confirmar."
+    },
+    {
+      "plantilla": "slidesgo/List Infographics by Slidesgo.pptx",
+      "slide": 2,
+      "titulo": "Piloto con IGC hasta CALMA y después plataforma",
+      "textos": {
+        "102": "1 · Ahora",
+        "103": [
+          "Tarjeta de impacto a 72 h",
+          "Resumen diario para PR a las 7:00",
+          "PR revisa 100 etiquetas"
+        ],
+        "124": "2 · Hasta CALMA",
+        "125": [
+          "Modo war room el día del resultado",
+          "Alertas a IR y legal",
+          "Modelo propio con datos de IGC"
+        ],
+        "126": "3 · Plataforma",
+        "127": [
+          "Ejecución diaria automática",
+          "Varias empresas en una sola instancia",
+          "Piloto con 2-3 small caps"
+        ]
+      },
+      "borrar": [
+        95
+      ],
+      "notas": "Fase 1 se puede hacer con exportaciones manuales, como el dataset de Luis. Fase 2 depende de la licencia de StockTwits. Fase 3 es una decisión de producto: el piloto con otras empresas y el precio están POR CONFIRMAR. Fechas: el resultado de CALMA se espera para dic-2026 o ene-2027.",
+      "tamanos": {
+        "102": 14,
+        "124": 14,
+        "126": 14
+      }
+    },
+    {
+      "slide": 17,
+      "titulo": "Para arrancar esta semana necesitamos tres cosas y una decisión",
+      "notas": "Cierre: pedir los recursos del piloto y la decisión de explorar el radar como producto. Nada de esto publica ni responde en redes; toda acción la decide una persona (Reg FD, §401(d) de NYSE American, eventos adversos al equipo de seguridad).",
+      "borrar": [
+        471,
+        475,
+        482,
+        488,
+        496
+      ]
+    }
+  ],
+  "cambiar_colores": [
+    [
+      "7F629B",
+      "5C2299"
+    ],
+    [
+      "876D9E",
+      "5C2299"
+    ],
+    [
+      "8F7D9C",
+      "6E2264"
+    ],
+    [
+      "9E89A7",
+      "ACACC6"
+    ],
+    [
+      "AF9EAE",
+      "CFD5EA"
+    ],
+    [
+      "C2B2B7",
+      "E9EBF5"
+    ],
+    [
+      "8A909A",
+      "767676"
+    ]
+  ]
+}

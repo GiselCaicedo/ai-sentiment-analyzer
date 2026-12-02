@@ -1,0 +1,161 @@
+{
+  "biblioteca": "~/deckkit/plantillas",
+  "base": "propias/PRISM_2.0_Proposal.pptx",
+  "credito": "Templates: Slidesgo and Freepik. Data: 186 public IGC comments, yfinance, IGC email metrics. Mockups: GPT.",
+  "slides": [
+    {
+      "slide": 1,
+      "titulo": "Investor Radar",
+      "textos": {
+        "52": "Counting people, not posts, in IGC's investor conversation",
+        "55": "Product proposal · December 2026"
+      },
+      "borrar": [
+        53,
+        54
+      ],
+      "notas": "Same family as the PRISM 2.0 proposal. Thesis: in a small cap, a handful of accounts can define 'market sentiment'. Measuring it by people, with the why and the evidence, helps IGC before the CALMA readout and is a gap no audience tool sells for retail holders. Sources: outputs/report.html, outputs/metrics.json."
+    },
+    {
+      "slide": 3,
+      "titulo": "We hear the posts, not the people behind them",
+      "textos": {
+        "89": "Who: two accounts wrote 45 of the 56 negative comments about IGC.",
+        "92": [
+          "One author wrote 43 of 186",
+          "Yahoo looks negative because of one person",
+          "Same text posted by 2 accounts"
+        ],
+        "90": "Why: the doubt is about insiders, cash and silence, not about the drug.",
+        "93": [
+          "CALMA science: 15 bullish, 3 bearish",
+          "Insiders and silence: 10 of 12 bearish",
+          "Oct 29: 5 asked IGC to speak"
+        ],
+        "94": "A generic tool reports one number: −2.8",
+        "95": "Who",
+        "97": "Why",
+        "86": "We hear the posts, not the people behind them"
+      },
+      "notas": "Source: outputs/metrics.json. Net score (bull - bear)/(bull + bear) x 100 = -2.8 with all 186 comments; +63.3 without those 2 authors (n=130); +33.3 with one vote per author (n=60). Themes from the LLM teacher labels: CALMA clinical efficacy 33 comments (15 bullish, 3 bearish); management 12 (10 bearish). Labels are LLM output, not yet human-validated."
+    },
+    {
+      "slide": 4,
+      "titulo": "Two views no sentiment tool gives today",
+      "textos": {
+        "3": "Who is the market: people, not posts",
+        "8": "Mute one voice and the score moves from −2.8 to +63.3. Concept mockup with IGC's real numbers.",
+        "10": "What each release did",
+        "11": "PRISM was reposted 21 times; only 2 of 30 investors discussed it. Concept mockup with real numbers; price lines illustrative.",
+        "2": "Two views no sentiment tool gives today"
+      },
+      "borrar": [
+        4,
+        5,
+        6,
+        7,
+        9
+      ],
+      "notas": "Both screens are concept mockups generated with GPT from the real figures (outputs/metrics.json, outputs/release_impact.json). The working prototype (outputs/report.html) already computes both views. CALMA enrollment: 3 reposts, net +40. PRISM: 21 reposts by 18 accounts, net -68, price -10.7% in 3 days. Patent: only day 0 of data."
+    },
+    {
+      "slide": 5,
+      "titulo": "Companies already pay to hear institutional investors",
+      "textos": {
+        "5": "Perception studies\nOutside interviews with investors; 1-3 months each.",
+        "6": "IR platforms\nInstitutional ownership and targeting (Q4: 2,600+ firms).",
+        "7": "Media monitoring\nVolume, reach and positive or negative tone.",
+        "8": "Small-cap reality\nRetail holders dominate; quorum is hard without them.",
+        "9": "The gap\nNo one tells you which retail voices drive the story.",
+        "4": "Bottom to top: what is sold today, up to what nobody sells for retail holders. Public vendor material; to confirm in demos.",
+        "2": "Companies already pay to hear institutional investors"
+      },
+      "borrar": [
+        3
+      ],
+      "notas": "Like the GrandPad slide in PRISM 2.0: what already exists and works. Perception studies: ICR, Euronext, IR Impact (1-3 months; one UK example ~GBP 120k a year including other IR services; vendor sources). Q4: q4inc.com (2,600+ companies, shareholder intelligence, surveillance). Quorum: Goodwin 2023, Cooley 2023, Columbia CLS Blue Sky 2025, Sodali/BriaCell 2025. 'Nobody sells it' is based on public material: TO CONFIRM in demos."
+    },
+    {
+      "slide": 8,
+      "titulo": "When investors ask IGC to speak, IR knows that day",
+      "borrar": [
+        3,
+        4,
+        6,
+        7,
+        8
+      ],
+      "notas": "Real screens from the working prototype. Day-level replay with one fixed rule: it fires on 2 of 34 days (Oct 13, Oct 29). Oct 29: 35 organic comments, 14x the baseline, 21 authors, 5 asked the company to respond, same text on two platforms, intraday low $0.08. Source: outputs/early_warning.json, outputs/digests/2026-10-29.md. Data has dates, not times; threshold set with this data, needs validation.",
+      "textos": {
+        "2": "When investors ask IGC to speak, IR knows that day"
+      }
+    },
+    {
+      "slide": 4,
+      "titulo": "Every day, the radar informs and a person decides",
+      "textos": {
+        "3": "One routine for PR and IR",
+        "8": "Collect newswire, email, social and price; understand who says what and why; a person decides; each release teaches the next. Concept mockup (GPT).",
+        "10": "What it never does",
+        "11": "It never posts or replies. Material news goes out through filings and press releases; possible adverse-event language goes to the safety team.",
+        "2": "Every day, the radar informs and a person decides"
+      },
+      "borrar": [
+        4,
+        5,
+        6,
+        7,
+        9
+      ],
+      "notas": "Guardrails: Regulation FD; NYSE American Section 401(d) statements are decided by IR and counsel; adverse-event language about IGC-AD1 is routed to the safety/regulatory team (confirm obligations with regulatory counsel). Outputs: 07:00 digest, 72 h release scorecard, alert to IR & counsel. AI stack: LLM labeler with verified evidence; FinBERT, RoBERTa-StockTwits, hedge and irony models compared; own Qwen 1.5B + LoRA model trained on a laptop GPU: 58.1% vs 47.8% for FinBERT on 186 held-out comments."
+    },
+    {
+      "slide": 9,
+      "titulo": "A working pilot before the CALMA readout",
+      "textos": {
+        "1854": "Pilot",
+        "1844": "Dec 3",
+        "1828": "Approve",
+        "1829": "David approves the pilot and the data access.",
+        "1845": "Dec 7–11",
+        "1830": "Connect",
+        "1831": "StockTwits data, newswire reports, 07:00 digest.",
+        "1846": "Next release",
+        "1832": "Measure",
+        "1833": "72 h scorecard on IGC's next press release.",
+        "1847": "Readout day",
+        "1834": "War room",
+        "1835": "Live investor questions to IR on CALMA topline.",
+        "1848": "After",
+        "1836": "Decide",
+        "1837": "Review with Ram: go or no-go as a product.",
+        "1826": "A working pilot before the CALMA readout"
+      },
+      "notas": "Dates to confirm. CALMA topline is expected December 2026 or January 2027. The 07:00 digest already runs on manual exports (src/daily_digest.py). Data access needed: StockTwits license, ACCESS Newswire pickup reports; 2 h a week from PR to check labels."
+    },
+    {
+      "slide": 11,
+      "titulo": "Who pays: IGC first, then other small caps",
+      "textos": {
+        "1195": "Price not validated yet. For reference, institutional perception studies can cost ~£120k a year (one UK example, vendor source).",
+        "1191": "Dec 2026",
+        "1204": "Validate",
+        "1205": "IGC pilot. Product team covers it.",
+        "1192": "Q1 2027",
+        "1214": "Prove",
+        "1215": "Scorecards on 3+ releases; PR checks labels.",
+        "1193": "Q2 2027",
+        "1209": "Pilot",
+        "1210": "2-3 retail-heavy small caps, paid pilot.",
+        "1194": "Goal",
+        "1199": "Sell",
+        "1200": "Subscription for small-cap IR teams.",
+        "1190": "Who pays: IGC first, then other small caps"
+      },
+      "borrar": [
+        1216
+      ],
+      "notas": "Quarters after Dec 2026 are a proposal, to confirm. Pricing, demand and pilot candidates are not validated. The ask: approve the pilot, data access (StockTwits license, newswire reports), 2 h a week from PR, and a go/no-go after the readout."
+    }
+  ]
+}

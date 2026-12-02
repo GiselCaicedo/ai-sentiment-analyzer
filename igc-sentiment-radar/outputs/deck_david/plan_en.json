@@ -1,0 +1,172 @@
+{
+  "biblioteca": "~/deckkit/plantillas",
+  "base": "slidesgo/Ultimate Business Loan Spreadsheets Infographics by Slidesgo.pptx",
+  "paleta": [
+    "191585",
+    "D9303A",
+    "5C2299",
+    "B72633",
+    "ACACC6",
+    "767676"
+  ],
+  "cambiar_colores": [
+    [
+      "7F629B",
+      "5C2299"
+    ],
+    [
+      "876D9E",
+      "5C2299"
+    ],
+    [
+      "8F7D9C",
+      "6E2264"
+    ],
+    [
+      "9E89A7",
+      "ACACC6"
+    ],
+    [
+      "AF9EAE",
+      "CFD5EA"
+    ],
+    [
+      "C2B2B7",
+      "E9EBF5"
+    ],
+    [
+      "8A909A",
+      "767676"
+    ]
+  ],
+  "cambiar_fuentes": {
+    "Fira Sans Extra Condensed": "Arial",
+    "Roboto": "Arial",
+    "Montserrat": "Arial",
+    "Montserrat Medium": "Arial",
+    "Montserrat SemiBold": "Arial"
+  },
+  "credito": "Templates: Slidesgo (Freepik). Data: 186 public IGC comments (Sep 28 - Nov 5, 2026), yfinance, IGC email metrics. Mockups: GPT.",
+  "slides": [
+    {
+      "slide": 1,
+      "titulo": "Count people, not posts: a retail-investor radar for small caps",
+      "textos": {
+        "47": "IGC findings, the AI behind them, and the path to a product · For David · Dec 2, 2026"
+      },
+      "borrar": [
+        48
+      ],
+      "notas": "Thesis: in small caps a handful of accounts can define 'market sentiment'. Measuring it by people, with the why and the evidence, helps IGC now and is a gap that audience-analysis tools leave open. The screen on the right is a concept mockup (GPT) built on the real IGC numbers; the working prototype does the same with the actual data (outputs/report.html). Sources: outputs/report.html, outputs/metrics.json."
+    },
+    {
+      "plantilla": "slidesgo/List Infographics by Slidesgo.pptx",
+      "slide": 17,
+      "titulo": "Public companies pay to hear institutional investors; the retail majority goes unheard",
+      "textos": {
+        "1131": "Why companies pay for this",
+        "1132": "To hear the market's real view before it shows up in the price: no surprises before a catalyst, a financing or a shareholder vote.",
+        "1133": "Small-cap reality",
+        "1134": [
+          "Retail holders dominate",
+          "Quorum is hard without them",
+          "Institutional tools miss them"
+        ],
+        "1116": "Retail insight",
+        "1117": "Who drives it and why, daily",
+        "1119": "Perception study",
+        "1120": "Why institutions think it",
+        "1122": "IR platforms",
+        "1123": "Institutional owners, targeting",
+        "1125": "Social listening",
+        "1126": "Volume, reach, sentiment"
+      },
+      "borrar": [
+        1081
+      ],
+      "notas": "Bottom to top = from what everyone sells to what nobody sells. Social listening (Meltwater, Cision, Brandwatch): volume, reach, sentiment. IR platforms (e.g. Q4: shareholder intelligence, targeting, surveillance of ownership changes; 2,600+ companies per its site). Perception studies: outside firm interviews investors about strategy, valuation drivers, capital structure; 1-3 months; one UK example ~GBP 120k a year including other IR services (Euronext/IR Impact; vendor sources). Gap = the same 'why' for retail holders, continuously. Small caps: retail-heavy registers struggle to reach quorum (Goodwin, Cooley, Columbia CLS Blue Sky 2025). Gap claims are from public material, TO CONFIRM in demos.",
+      "tamanos": {
+        "1117": 11,
+        "1120": 11,
+        "1123": 11,
+        "1126": 11,
+        "1116": 15,
+        "1119": 15,
+        "1122": 15,
+        "1125": 15
+      }
+    },
+    {
+      "slide": 28,
+      "titulo": "At IGC, two people wrote 45 of the 56 negative comments",
+      "textos": {
+        "798": "80%",
+        "796": "Of the negative",
+        "797": "Written by 2 authors",
+        "794": "23%",
+        "792": "Of everything",
+        "793": "Written by one person",
+        "790": "67%",
+        "788": "Of the people",
+        "789": "Lean bullish (20 of 30)"
+      },
+      "borrar": [
+        815
+      ],
+      "notas": "Source: outputs/metrics.json. Net score (bull - bear)/(bull + bear) x 100: -2.8 with all 186 comments; +63.3 without those 2 authors (n=130); +33.3 one vote per author (n=60). One author wrote 43 of 186 comments (Yahoo Finance). Labels: LLM (Claude Sentiment), not yet human-validated. A generic sentiment tool would have reported -2.8."
+    },
+    {
+      "slide": 9,
+      "titulo": "PRISM was the most reposted release, yet only 2 of 30 investors discussed it",
+      "borrar": [
+        283
+      ],
+      "notas": "Concept mockup generated with GPT, using IGC's real numbers from outputs/release_impact.json; the small price lines are illustrative. Reach is not resonance: PRISM had 21 reposts by 18 accounts but 2 of 30 investor comments were about it; the conversation was the price (-10.7% in 3 days). CALMA enrollment: 3 reposts, net +40. Patent: only day 0 of data. Three releases are an illustration, not a pattern."
+    },
+    {
+      "slide": 9,
+      "titulo": "A daily radar would have flagged Oct 29 and told IR who asked what",
+      "borrar": [
+        283
+      ],
+      "notas": "Screens from the working prototype. Left: day-level replay with one fixed rule; it fires on 2 of 34 days (Oct 13, Oct 29). Oct 29: 35 organic comments, 14x the baseline, 5 asked the company to respond, same text on two platforms, intraday low $0.08. Right: the 07:00 digest PR would have received. Day level only (no timestamps); threshold set with this data, needs validation."
+    },
+    {
+      "slide": 9,
+      "titulo": "The product turns this into a routine where a person always decides",
+      "borrar": [
+        283
+      ],
+      "notas": "Concept mockup (GPT). Collect: newswire pickup, email stats, StockTwits/Yahoo/X/Reddit, price. Understand: theme, doubt, exact evidence quote, opinion counted per person, same-text accounts, safety-language flag. Decide: a person; the system never posts or replies (Reg FD; NYSE American 401(d) statements are decided by IR and counsel; possible adverse-event language goes to the safety team). Learn: what each release taught us shapes the next one. Outputs: 07:00 digest, 72 h release scorecard, alert to IR & counsel."
+    },
+    {
+      "plantilla": "slidesgo/List Infographics by Slidesgo.pptx",
+      "slide": 2,
+      "titulo": "Built in one night, piloted through CALMA, then sold as a product",
+      "textos": {
+        "102": "1 · Built",
+        "103": [
+          "LLM labeler, evidence checked",
+          "4 open models compared",
+          "Own model: 58% vs 48% FinBERT"
+        ],
+        "124": "2 · Pilot with IGC",
+        "125": [
+          "72 h scorecard per release",
+          "07:00 digest for PR and IR",
+          "War room on readout day"
+        ],
+        "126": "3 · Product",
+        "127": [
+          "Daily, automated, multi-company",
+          "Retail perception subscription",
+          "2-3 small-cap pilots"
+        ]
+      },
+      "borrar": [
+        95
+      ],
+      "notas": "Built: python src/run_all.py; LLM teacher (7 fields, evidence verified as exact substring); FinBERT, RoBERTa-StockTwits, BERTweet-Hedge, irony model; Qwen2.5-1.5B + LoRA trained on an RTX 3060 in 1 h 35 min: 58.1% vs 47.8% for FinBERT on 186 held-out comments. Pilot needs ACCESS Newswire pickup reports, a StockTwits data license, 2 h/week from PR. Product: pricing, demand and pilots TO CONFIRM. Guardrails: never posts or replies; Reg FD; adverse-event language routed to the safety team."
+    }
+  ]
+}

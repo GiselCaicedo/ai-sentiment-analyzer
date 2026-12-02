@@ -51,4 +51,4 @@ with tab5:
     st.dataframe(view[["ID", "Date", "Medium", "author_anon", "Comment", "teacher_label", "tema_name", "duda",
                        "evidencia", "accion_sugerida", "finbert_label", "stocktwits_label"]],
                  hide_index=True, width="stretch")
-st.info((OUT / "memo.md").read_text(encoding="utf-8"))
+st.info((OUT / "memo_for_ram.md").read_text(encoding="utf-8"))

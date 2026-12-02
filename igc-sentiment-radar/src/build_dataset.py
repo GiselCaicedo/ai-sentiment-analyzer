@@ -1,6 +1,6 @@
 """Merge all sources into data/social_all.csv with the master schema + `origin`.
 
-Sources: the hand-collected master CSV (master), the StockTwits public stream
+Sources: Luis's master CSV (luis_master), the StockTwits public stream
 (stocktwits_api, if collected) and Reddit (reddit_api, if collected).
 Dedup key: normalized text + user + date.
 """
@@ -51,7 +51,7 @@ def norm(text: str) -> str:
 
 def main() -> None:
     master = pd.read_csv(MASTER)
-    master["origin"] = "master"
+    master["origin"] = "luis_master"
     st = load_stocktwits(int(master["ID"].max()) + 1)
     frames = [master[COLUMNS]] + ([st[COLUMNS]] if len(st) else [])
     allrows = pd.concat(frames, ignore_index=True)

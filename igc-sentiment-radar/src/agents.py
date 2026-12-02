@@ -1,4 +1,4 @@
-"""Step 6 — agent debate (optimist, skeptic, head of communications) -> memo for a person to review.
+"""Step 6 — agent debate (optimist, skeptic, head of communications) -> memo for Ram.
 
 API mode (`--api`): three sequential Anthropic calls (key from ANTHROPIC_API_KEY), each
 given the metrics plus the labeled comments, allowed to cite only real IDs as [ID n].
@@ -71,7 +71,7 @@ def main() -> None:
         texts = {role: (AGENTS / f"{role}.md").read_text(encoding="utf-8") for role in ROLES}
     problems = validate(texts, set(df["ID"].astype(int)))
     cited = sorted({int(i) for t in texts.values() for i in CITE.findall(t)})
-    (OUTPUTS / "memo.md").write_text(texts["comms_memo"], encoding="utf-8")
+    (OUTPUTS / "memo_for_ram.md").write_text(texts["comms_memo"], encoding="utf-8")
     (OUTPUTS / "agents_debate.json").write_text(json.dumps(
         {"texts": texts, "cited_ids": cited, "problems": problems,
          "mode": "api" if args.api else "claude_code_manual_2026-12-01"}, indent=2), encoding="utf-8")

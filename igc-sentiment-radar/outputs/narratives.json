@@ -1,0 +1,704 @@
+{
+  "bertopic_topics": [
+    {
+      "topic": 0,
+      "n": 113,
+      "words": [
+        "results",
+        "phase",
+        "news",
+        "shares",
+        "ii",
+        "price"
+      ],
+      "mean_polarity": 0.17,
+      "teacher_topic_mode": "Price / trading",
+      "example_ids": [
+        1,
+        2,
+        4,
+        5
+      ]
+    },
+    {
+      "topic": 1,
+      "n": 46,
+      "words": [
+        "shares",
+        "like",
+        "volume",
+        "insiders",
+        "company",
+        "cents"
+      ],
+      "mean_polarity": -0.59,
+      "teacher_topic_mode": "Price / trading",
+      "example_ids": [
+        3,
+        10,
+        11,
+        19
+      ]
+    },
+    {
+      "topic": 2,
+      "n": 27,
+      "words": [
+        "alzheimers",
+        "ai",
+        "risk",
+        "pharma",
+        "igc",
+        "igc pharma"
+      ],
+      "mean_polarity": 0.11,
+      "teacher_topic_mode": "AI platforms",
+      "example_ids": [
+        18,
+        30,
+        31,
+        33
+      ]
+    }
+  ],
+  "topics_over_time": [
+    {
+      "Topic": 0,
+      "Words": "igc, igc pharma, pharma, trial, results",
+      "Frequency": 14,
+      "Timestamp": "2026-09-28"
+    },
+    {
+      "Topic": 1,
+      "Words": "hit, stock, cheap, 25, come",
+      "Frequency": 4,
+      "Timestamp": "2026-09-28"
+    },
+    {
+      "Topic": 2,
+      "Words": "going, alzheimers, ai, risk, pharma",
+      "Frequency": 1,
+      "Timestamp": "2026-09-28"
+    },
+    {
+      "Topic": 0,
+      "Words": "like add, add, know, early, million",
+      "Frequency": 4,
+      "Timestamp": "2026-10-05"
+    },
+    {
+      "Topic": 1,
+      "Words": "volume, going, good, morning, like",
+      "Frequency": 4,
+      "Timestamp": "2026-10-05"
+    },
+    {
+      "Topic": 0,
+      "Words": "results, news, phase, ii, phase ii",
+      "Frequency": 23,
+      "Timestamp": "2026-10-12"
+    },
+    {
+      "Topic": 1,
+      "Words": "good, insiders, shares, like, volume",
+      "Frequency": 9,
+      "Timestamp": "2026-10-12"
+    },
+    {
+      "Topic": 2,
+      "Words": "alzheimers, ai, risk, pharma, igc",
+      "Frequency": 23,
+      "Timestamp": "2026-10-12"
+    },
+    {
+      "Topic": 0,
+      "Words": "price, news, q4, watch, emoji",
+      "Frequency": 18,
+      "Timestamp": "2026-10-19"
+    },
+    {
+      "Topic": 1,
+      "Words": "cents, did, ago, morning, couple",
+      "Frequency": 6,
+      "Timestamp": "2026-10-19"
+    },
+    {
+      "Topic": 0,
+      "Words": "shares, results, market, know, just",
+      "Frequency": 44,
+      "Timestamp": "2026-10-26"
+    },
+    {
+      "Topic": 1,
+      "Words": "shares, company, insiders, like, volume",
+      "Frequency": 16,
+      "Timestamp": "2026-10-26"
+    },
+    {
+      "Topic": 2,
+      "Words": "alzheimers, trial, ai, risk, alzheimer",
+      "Frequency": 3,
+      "Timestamp": "2026-10-26"
+    },
+    {
+      "Topic": 0,
+      "Words": "phase, agitation, ii, phase ii, igc",
+      "Frequency": 10,
+      "Timestamp": "2026-11-02"
+    },
+    {
+      "Topic": 1,
+      "Words": "hold, break, shares, insiders, like",
+      "Frequency": 7,
+      "Timestamp": "2026-11-02"
+    }
+  ],
+  "daily": [
+    {
+      "date": "2026-09-28",
+      "n": 1,
+      "mean": 0.0
+    },
+    {
+      "date": "2026-09-29",
+      "n": 2,
+      "mean": -0.5
+    },
+    {
+      "date": "2026-09-30",
+      "n": 9,
+      "mean": 0.333
+    },
+    {
+      "date": "2026-10-01",
+      "n": 4,
+      "mean": 0.5
+    },
+    {
+      "date": "2026-10-02",
+      "n": 1,
+      "mean": 0.0
+    },
+    {
+      "date": "2026-10-03",
+      "n": 2,
+      "mean": 1.0
+    },
+    {
+      "date": "2026-10-05",
+      "n": 2,
+      "mean": 1.0
+    },
+    {
+      "date": "2026-10-06",
+      "n": 2,
+      "mean": 0.5
+    },
+    {
+      "date": "2026-10-08",
+      "n": 3,
+      "mean": -0.667
+    },
+    {
+      "date": "2026-10-09",
+      "n": 1,
+      "mean": 0.0
+    },
+    {
+      "date": "2026-10-12",
+      "n": 2,
+      "mean": 0.0
+    },
+    {
+      "date": "2026-10-13",
+      "n": 29,
+      "mean": -0.138
+    },
+    {
+      "date": "2026-10-14",
+      "n": 10,
+      "mean": -0.4
+    },
+    {
+      "date": "2026-10-15",
+      "n": 6,
+      "mean": -0.5
+    },
+    {
+      "date": "2026-10-16",
+      "n": 6,
+      "mean": -0.833
+    },
+    {
+      "date": "2026-10-17",
+      "n": 1,
+      "mean": 0.0
+    },
+    {
+      "date": "2026-10-18",
+      "n": 1,
+      "mean": 1.0
+    },
+    {
+      "date": "2026-10-19",
+      "n": 4,
+      "mean": 0.5
+    },
+    {
+      "date": "2026-10-20",
+      "n": 6,
+      "mean": 0.333
+    },
+    {
+      "date": "2026-10-21",
+      "n": 3,
+      "mean": 0.0
+    },
+    {
+      "date": "2026-10-22",
+      "n": 4,
+      "mean": 0.25
+    },
+    {
+      "date": "2026-10-23",
+      "n": 6,
+      "mean": -0.333
+    },
+    {
+      "date": "2026-10-24",
+      "n": 1,
+      "mean": 1.0
+    },
+    {
+      "date": "2026-10-26",
+      "n": 3,
+      "mean": -0.667
+    },
+    {
+      "date": "2026-10-27",
+      "n": 1,
+      "mean": 0.0
+    },
+    {
+      "date": "2026-10-28",
+      "n": 7,
+      "mean": -0.143
+    },
+    {
+      "date": "2026-10-29",
+      "n": 35,
+      "mean": 0.0
+    },
+    {
+      "date": "2026-10-30",
+      "n": 14,
+      "mean": 0.143
+    },
+    {
+      "date": "2026-10-31",
+      "n": 1,
+      "mean": -1.0
+    },
+    {
+      "date": "2026-11-01",
+      "n": 2,
+      "mean": 0.0
+    },
+    {
+      "date": "2026-11-02",
+      "n": 2,
+      "mean": 0.5
+    },
+    {
+      "date": "2026-11-03",
+      "n": 7,
+      "mean": -0.286
+    },
+    {
+      "date": "2026-11-04",
+      "n": 1,
+      "mean": 1.0
+    },
+    {
+      "date": "2026-11-05",
+      "n": 7,
+      "mean": -0.286
+    }
+  ],
+  "change_points_all": {
+    "pelt_bic": [],
+    "binseg_2": [
+      "2026-10-12",
+      "2026-10-17"
+    ],
+    "penalty": 2.01
+  },
+  "daily_without_top2": [
+    {
+      "date": "2026-09-28",
+      "n": 1,
+      "mean": 0.0
+    },
+    {
+      "date": "2026-09-29",
+      "n": 1,
+      "mean": 0.0
+    },
+    {
+      "date": "2026-09-30",
+      "n": 7,
+      "mean": 0.714
+    },
+    {
+      "date": "2026-10-01",
+      "n": 3,
+      "mean": 0.333
+    },
+    {
+      "date": "2026-10-02",
+      "n": 1,
+      "mean": 0.0
+    },
+    {
+      "date": "2026-10-03",
+      "n": 2,
+      "mean": 1.0
+    },
+    {
+      "date": "2026-10-05",
+      "n": 2,
+      "mean": 1.0
+    },
+    {
+      "date": "2026-10-08",
+      "n": 1,
+      "mean": 0.0
+    },
+    {
+      "date": "2026-10-12",
+      "n": 2,
+      "mean": 0.0
+    },
+    {
+      "date": "2026-10-13",
+      "n": 24,
+      "mean": 0.042
+    },
+    {
+      "date": "2026-10-14",
+      "n": 6,
+      "mean": 0.0
+    },
+    {
+      "date": "2026-10-15",
+      "n": 3,
+      "mean": 0.0
+    },
+    {
+      "date": "2026-10-16",
+      "n": 2,
+      "mean": -0.5
+    },
+    {
+      "date": "2026-10-17",
+      "n": 1,
+      "mean": 0.0
+    },
+    {
+      "date": "2026-10-18",
+      "n": 1,
+      "mean": 1.0
+    },
+    {
+      "date": "2026-10-19",
+      "n": 4,
+      "mean": 0.5
+    },
+    {
+      "date": "2026-10-20",
+      "n": 3,
+      "mean": 1.0
+    },
+    {
+      "date": "2026-10-21",
+      "n": 1,
+      "mean": 1.0
+    },
+    {
+      "date": "2026-10-22",
+      "n": 4,
+      "mean": 0.25
+    },
+    {
+      "date": "2026-10-23",
+      "n": 3,
+      "mean": 0.333
+    },
+    {
+      "date": "2026-10-24",
+      "n": 1,
+      "mean": 1.0
+    },
+    {
+      "date": "2026-10-26",
+      "n": 1,
+      "mean": 0.0
+    },
+    {
+      "date": "2026-10-27",
+      "n": 1,
+      "mean": 0.0
+    },
+    {
+      "date": "2026-10-28",
+      "n": 5,
+      "mean": 0.2
+    },
+    {
+      "date": "2026-10-29",
+      "n": 30,
+      "mean": 0.1
+    },
+    {
+      "date": "2026-10-30",
+      "n": 10,
+      "mean": 0.6
+    },
+    {
+      "date": "2026-10-31",
+      "n": 1,
+      "mean": -1.0
+    },
+    {
+      "date": "2026-11-01",
+      "n": 1,
+      "mean": 1.0
+    },
+    {
+      "date": "2026-11-02",
+      "n": 2,
+      "mean": 0.5
+    },
+    {
+      "date": "2026-11-03",
+      "n": 2,
+      "mean": 1.0
+    },
+    {
+      "date": "2026-11-04",
+      "n": 1,
+      "mean": 1.0
+    },
+    {
+      "date": "2026-11-05",
+      "n": 3,
+      "mean": 0.0
+    }
+  ],
+  "change_points_without_top2": {
+    "pelt_bic": [],
+    "binseg_2": [
+      "2026-10-19",
+      "2026-10-24"
+    ],
+    "penalty": 1.76
+  },
+  "theme_week": [
+    {
+      "Week Start (Mon)": "2026-09-28",
+      "tema_name": "CALMA clinical efficacy",
+      "n": 7,
+      "mean_pol": 0.86
+    },
+    {
+      "Week Start (Mon)": "2026-09-28",
+      "tema_name": "Cash / dilution",
+      "n": 1,
+      "mean_pol": -1.0
+    },
+    {
+      "Week Start (Mon)": "2026-09-28",
+      "tema_name": "Other",
+      "n": 2,
+      "mean_pol": 0.0
+    },
+    {
+      "Week Start (Mon)": "2026-09-28",
+      "tema_name": "Price / trading",
+      "n": 9,
+      "mean_pol": 0.56
+    },
+    {
+      "Week Start (Mon)": "2026-10-05",
+      "tema_name": "CALMA clinical efficacy",
+      "n": 1,
+      "mean_pol": 1.0
+    },
+    {
+      "Week Start (Mon)": "2026-10-05",
+      "tema_name": "Cash / dilution",
+      "n": 4,
+      "mean_pol": -0.75
+    },
+    {
+      "Week Start (Mon)": "2026-10-05",
+      "tema_name": "Price / trading",
+      "n": 3,
+      "mean_pol": 1.0
+    },
+    {
+      "Week Start (Mon)": "2026-10-12",
+      "tema_name": "AI platforms",
+      "n": 22,
+      "mean_pol": 0.0
+    },
+    {
+      "Week Start (Mon)": "2026-10-12",
+      "tema_name": "CALMA clinical efficacy",
+      "n": 5,
+      "mean_pol": 0.0
+    },
+    {
+      "Week Start (Mon)": "2026-10-12",
+      "tema_name": "Cash / dilution",
+      "n": 3,
+      "mean_pol": -1.33
+    },
+    {
+      "Week Start (Mon)": "2026-10-12",
+      "tema_name": "Management",
+      "n": 1,
+      "mean_pol": -1.0
+    },
+    {
+      "Week Start (Mon)": "2026-10-12",
+      "tema_name": "Other",
+      "n": 1,
+      "mean_pol": 0.0
+    },
+    {
+      "Week Start (Mon)": "2026-10-12",
+      "tema_name": "Price / trading",
+      "n": 23,
+      "mean_pol": -0.7
+    },
+    {
+      "Week Start (Mon)": "2026-10-19",
+      "tema_name": "CALMA clinical efficacy",
+      "n": 6,
+      "mean_pol": 0.67
+    },
+    {
+      "Week Start (Mon)": "2026-10-19",
+      "tema_name": "Other",
+      "n": 1,
+      "mean_pol": 0.0
+    },
+    {
+      "Week Start (Mon)": "2026-10-19",
+      "tema_name": "Price / trading",
+      "n": 16,
+      "mean_pol": 0.06
+    },
+    {
+      "Week Start (Mon)": "2026-10-19",
+      "tema_name": "Regulation / IP / listing",
+      "n": 1,
+      "mean_pol": 1.0
+    },
+    {
+      "Week Start (Mon)": "2026-10-26",
+      "tema_name": "CALMA clinical efficacy",
+      "n": 13,
+      "mean_pol": 0.38
+    },
+    {
+      "Week Start (Mon)": "2026-10-26",
+      "tema_name": "Cash / dilution",
+      "n": 1,
+      "mean_pol": 0.0
+    },
+    {
+      "Week Start (Mon)": "2026-10-26",
+      "tema_name": "Management",
+      "n": 8,
+      "mean_pol": -0.75
+    },
+    {
+      "Week Start (Mon)": "2026-10-26",
+      "tema_name": "Other",
+      "n": 2,
+      "mean_pol": 0.0
+    },
+    {
+      "Week Start (Mon)": "2026-10-26",
+      "tema_name": "Price / trading",
+      "n": 38,
+      "mean_pol": 0.03
+    },
+    {
+      "Week Start (Mon)": "2026-10-26",
+      "tema_name": "Regulation / IP / listing",
+      "n": 1,
+      "mean_pol": -1.0
+    },
+    {
+      "Week Start (Mon)": "2026-11-02",
+      "tema_name": "CALMA clinical efficacy",
+      "n": 1,
+      "mean_pol": 0.0
+    },
+    {
+      "Week Start (Mon)": "2026-11-02",
+      "tema_name": "Cash / dilution",
+      "n": 1,
+      "mean_pol": 0.0
+    },
+    {
+      "Week Start (Mon)": "2026-11-02",
+      "tema_name": "Management",
+      "n": 3,
+      "mean_pol": -1.33
+    },
+    {
+      "Week Start (Mon)": "2026-11-02",
+      "tema_name": "Price / trading",
+      "n": 8,
+      "mean_pol": -0.12
+    },
+    {
+      "Week Start (Mon)": "2026-11-02",
+      "tema_name": "Regulation / IP / listing",
+      "n": 2,
+      "mean_pol": 0.5
+    },
+    {
+      "Week Start (Mon)": "2026-11-02",
+      "tema_name": "Safety",
+      "n": 2,
+      "mean_pol": 2.0
+    }
+  ],
+  "theme_change_points": {
+    "CALMA clinical efficacy": {
+      "pelt_bic": [],
+      "binseg_2": [
+        "2026-10-03",
+        "2026-10-19"
+      ],
+      "penalty": 1.66
+    },
+    "Price / trading": {
+      "pelt_bic": [],
+      "binseg_2": [
+        "2026-10-06",
+        "2026-10-17"
+      ],
+      "penalty": 2.97
+    }
+  },
+  "params": {
+    "min_topic_size": 4,
+    "seed": 42
+  }
+}

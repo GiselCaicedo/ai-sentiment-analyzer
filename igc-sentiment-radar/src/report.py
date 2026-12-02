@@ -201,14 +201,15 @@ def build() -> str:
 <link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,700&family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Mono&display=swap" rel="stylesheet">
 <style>{css}</style></head><body>
 <header class="mast"><div class="wrap">
-<p class="kicker">IGC Pharma · Investor sentiment</p>
-<h1>Investor sentiment, counted per person</h1>
+<p class="kicker">IGC Pharma · Investor sentiment · Product meeting, Dec 2, 2026</p>
+<h1>The negative mood is mostly two people</h1>
 <p class="dek">{m['n_comments']} public comments, {m['date_min']} to {m['date_max']}, from {m['n_authors']} authors
-(StockTwits {m['by_medium'].get('StockTwits', 0)}, Yahoo Finance {m['by_medium'].get('Yahoo Finance', 0)}, X {m['by_medium'].get('X', 0)}, Reddit {m['by_medium'].get('Reddit', 0)}).</p>
-<nav class="toc" aria-label="Highlights"><a href="#finding"><b>Finding</b>{v['bearish_from_top2']} of {v['bearish_total']} bearish comments come from 2 people</a>
+(StockTwits {m['by_medium'].get('StockTwits', 0)}, Yahoo Finance {m['by_medium'].get('Yahoo Finance', 0)}, X {m['by_medium'].get('X', 0)}, Reddit {m['by_medium'].get('Reddit', 0)}).
+Counted per comment, sentiment looks split. Counted per person, most people lean bullish, and the doubt sits on insiders, cash and company silence, not on the drug.</p>
+<nav class="toc" aria-label="Highlights"><a href="#finding"><b>Finding</b>45 of 56 bearish comments come from 2 people</a>
 <a href="#simulator"><b>Try it</b>Mute one voice and watch the market flip</a>
 <a href="#early"><b>Early warning</b>What the radar would have said on Oct 29</a>
-<a href="#radar"><b>Proposal</b>Measure what each press release does</a></nav>
+<a href="#radar"><b>Proposal</b>Measure what every press release really does</a></nav>
 </div></header>
 <main class="wrap">
 
@@ -222,7 +223,7 @@ The same data gives four different headline numbers depending on how you count:<
 <div class="figure">{charts.author_bars(m['top_authors'], m['n_comments'])}
 <p class="cap"><span class="sw bull"></span>bullish <span class="sw neu"></span>neutral <span class="sw bear"></span>bearish (Claude Sentiment). Names anonymized; company and media accounts keep their handle.</p></div>
 <p class="note">Also confirmed: of {v['stocktwits_bullish_tag']} StockTwits posts carrying the platform's «Bullish» tag, {v['stocktwits_bullish_tag_neutral_text']} have neutral text (tickers only, reposts, watchlists).
-{v['ai_mentions']} comments mention AI; {v['ai_mentions_neutral']} are neutral reposts of the PRISM release.</p>
+{v['ai_mentions']} comments mention AI; {v['ai_mentions_neutral']} are neutral reposts of the PRISM release, so the AI news reached feeds but produced almost no opinion.</p>
 </section>
 
 <section id="simulator"><h2><span>2</span>Try it: who is the market?</h2>
@@ -234,22 +235,23 @@ The same data gives four different headline numbers depending on how you count:<
 <div class="figure wide">{charts.price_events(prices, events, daily, '2026-09-21', '2026-11-12')}
 <p class="cap">IGC daily close and volume (yfinance). Dots: comments per day, colored by mean teacher polarity. Dashed lines: events dated from the newswire reposts in the data.</p></div>
 {weekly_table(m['weekly_claude'])}
-<p class="cap">Net score per week (Claude Sentiment), with n. Faded cells have fewer than 5 comments. {escape(a_row['author'])} wrote {a_row['n']} of its {m['by_medium'].get('Yahoo Finance', 0)} comments.</p>
+<p class="cap">Net score per week (Claude Sentiment), with n. Faded cells have fewer than 5 comments. Yahoo Finance is negative in 4 of 6 weeks, and {escape(a_row['author'])} wrote {a_row['n']} of its {m['by_medium'].get('Yahoo Finance', 0)} comments.</p>
 <p><b>Change points (ruptures).</b> With a BIC-style penalty (Pelt, {cp_all['penalty']}), there is <b>no statistically robust shift</b> in daily sentiment: {cp_all['pelt_bic'] or 'none'}.
-Forced to pick two breaks, Binseg puts them at {', '.join(cp_all['binseg_2'])}. Without the two loudest bearish authors they move to {', '.join(cp_wo['binseg_2'])}.</p>
+Forced to pick two breaks, Binseg puts them at {', '.join(cp_all['binseg_2'])}, the bearish stretch after the PRISM release. Without the two loudest bearish authors those breaks move to {', '.join(cp_wo['binseg_2'])} and the stretch disappears. The "turn after PRISM" is two people, not the market.</p>
 </section>
 
 <section id="early"><h2><span>4</span>Early warning: replaying October 29</h2>
-<p>Replaying every day with one fixed rule:</p>
+<p>Could this have told Ram something on the day, not four weeks later? Replaying every day with one fixed rule:</p>
 {interactive.early_warning(ew, df)}
 </section>
 
 <section id="themes"><h2><span>5</span>Themes and implicit doubt</h2>
 {theme_table(m, df)}
-<p><b>{sum(v2 for k, v2 in m['doubt_counts'].items() if k != 'none')} comments carry doubt</b> ({m['doubt_counts'].get('implicit', 0)} implicit, {m['doubt_counts'].get('explicit', 0)} explicit).</p>
+<p><b>{sum(v2 for k, v2 in m['doubt_counts'].items() if k != 'none')} comments carry doubt</b> ({m['doubt_counts'].get('implicit', 0)} implicit, {m['doubt_counts'].get('explicit', 0)} explicit).
+The science (CALMA) is the most positive theme. The most negative are <i>Management</i> (insider share deals, silence after the Oct 29 crash) and <i>Cash / dilution</i>, both heavily driven by one author.</p>
 <h3>Unsupervised check: BERTopic</h3>
 <table class="topics"><thead><tr><th>#</th><th>n</th><th>Top words</th><th>Mean polarity</th><th>Main teacher theme</th><th>Top authors</th></tr></thead><tbody>{t_rows}</tbody></table>
-<p class="note">With {m['n_comments']} comments BERTopic finds only {len(topics)} clusters (min size {nar['params']['min_topic_size']}). Topic modeling will become useful at 1,000+ comments.</p>
+<p class="note">With {m['n_comments']} comments BERTopic finds only {len(topics)} clusters (min size {nar['params']['min_topic_size']}). The negative cluster ("shares, volume, insiders, cents") is mostly one author's posts. Topic modeling will become useful at 1,000+ comments.</p>
 </section>
 
 <section id="models"><h2><span>6</span>Comparison with standard models</h2>
@@ -275,7 +277,7 @@ The dedicated hedge model catches {doubt['hedge_model_flags']}. None of these mo
 </section>
 
 <section id="limits"><h2><span>10</span>Limitations</h2><ul class="limits">
-<li><b>Small sample.</b> {m['n_comments']} comments over 6 weeks; some week × medium cells have fewer than 5 comments. Reddit has 1. No new data could be added: StockTwits' API returned 403 to the script, and Reddit and the newswire returned 403/404. Coverage ends {m['date_max']}.</li>
+<li><b>Small sample.</b> {m['n_comments']} comments over 6 weeks; some week × medium cells have fewer than 5 comments. Reddit has 1. No new data could be added: StockTwits' API returned 403 to the script, and Reddit and the newswire returned 403/404. Coverage ends {m['date_max']}, four weeks before this meeting.</li>
 <li><b>Coverage is uneven.</b> The comments were collected by hand per platform and week, so volume differences partly reflect collection, not conversation.</li>
 <li><b>No human-validated labels yet.</b> «Claude Sentiment» was produced by an LLM. This pipeline's teacher labels were also written by Claude (through Claude Code, because no API key was available tonight) with the master labels visible, so their {v['teacher_vs_claude_label_agreement']:.0%} agreement is <i>not</i> independent confirmation. A person should label ~100 comments before these numbers are quoted outside the team.</li>
 <li><b>Authors are not people.</b> Two accounts posted the same text on two platforms (ID 129 and ID 148). Handles can be duplicated or coordinated.</li>

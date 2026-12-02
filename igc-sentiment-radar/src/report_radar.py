@@ -48,7 +48,7 @@ def flow_svg() -> str:
               ("2 · Understand", ["Who repeated it, who discussed it", "Theme · doubt · evidence",
                                   "Opinion counted per person", "Same-text accounts", "Safety-language flag"],
                "LLM teacher + local model"),
-              ("3 · Decide (a person)", ["72 h scorecard → PR", "07:00 digest → PR / IR", "Alert → IR + counsel",
+              ("3 · Decide (a person)", ["72 h scorecard → PR, Ram", "07:00 digest → PR / IR", "Alert → IR + counsel",
                                          "Safety flag → safety team"], "no automatic posting"),
               ("4 · Learn", ["Which releases moved people?", "Which questions repeat?", "Which audiences engage?",
                              "Checked labels → retrain"], "next release is better")]
@@ -133,29 +133,41 @@ def section(digest_html: str, rel: list[dict]) -> str:
     src = "".join(f'<li><a href="{u}" target="_blank" rel="noopener">{escape(t)}</a></li>' for t, u in SOURCES)
     return f"""
 <p class="big">Where this fits best today: <b>measuring what each press release actually does</b>, across every channel IGC uses.</p>
+<p>That is PR's own read after reviewing the project. Journalist outreach is just starting (a handful of personal, embargo-based pitches), so there is not enough data there yet.
+Press releases, on the other hand, go out through ACCESS Newswire to roughly 600 outlets (about 30 of them real newsrooms, the rest reposting sites), plus email lists and social media.
+Every release produces data on all those channels, and today nobody puts it together.</p>
+
 <h3>The three releases in this dataset, side by side</h3>
 <div class="figure">{release_table(rel)}
 <p class="cap">Window: release day + {WINDOW_DAYS} days. The Nov 5 window has only the release day (the data ends Nov 5) and no email data.
 Net opinion counts investor comments, not reposts (Claude Sentiment labels).</p></div>
 <ul class="cols">
- <li><b>Reach is not resonance.</b> PRISM: ({prism['reposts']} reposts by {prism['repost_accounts']} accounts); {prism['organic_on_release']} of {prism['organic']} investor comments discussed it.
- Price over three days: {prism['price']['change_pct']:+.1f}%.</li>
- <li><b>CALMA enrollment release.</b> Reposts ({calma['reposts']}); net opinion (net {calma['net_score']:+.0f}; {calma['bull']} vs {calma['bear']}).</li>
+ <li><b>Reach is not resonance.</b> PRISM was the most repeated release ({prism['reposts']} reposts by {prism['repost_accounts']} accounts), yet only {prism['organic_on_release']} of {prism['organic']} investor comments discussed it.
+ The conversation was the price ({prism['price']['change_pct']:+.1f}% in three days) and one bearish voice ({escape(str(prism['top_author']))}, {prism['top_author_n']} of {prism['organic']}).</li>
+ <li><b>CALMA is the story investors engage with.</b> The enrollment release had far fewer reposts ({calma['reposts']}) but a positive conversation (net {calma['net_score']:+.0f}; {calma['bull']} vs {calma['bear']}).</li>
  <li><b>Email audiences behave very differently.</b> Institutional investors open and click (~{em['inst']['open']:.0f}% opens, {em['inst']['click']:.1f}% clicks); the Influencers list (~{em['inf_list']:,} contacts) produced {em['inf']['clicks']} clicks in {em['inf']['sends']} sends.</li>
+ <li><b>What a scorecard adds.</b> Today each of these facts lives in a different tool. Put together 72 hours after every release, they tell PR which messages to repeat, which audiences to rebuild and what to clarify next.</li>
 </ul>
-<p class="note">Three releases are an illustration, not a pattern. The scorecard becomes evidence after 10+ releases.</p>
+<p class="note">Three releases are an illustration, not a pattern. The scorecard becomes evidence after 10+ releases, which is also when the newswire pickup data makes it much richer.</p>
 
 <h3>The process</h3>
 <div class="figure wide">{flow_svg()}</div>
 <div class="rhythm">
- <div class="war"><b>Release + 72 h</b><span>Scorecard to PR: reach (newswire pickup, reposts), resonance (who discussed it, with what doubts), email by audience, price and volume, compared with past releases.</span></div>
+ <div class="war"><b>Release + 72 h</b><span>Scorecard to PR and Ram: reach (newswire pickup, reposts), resonance (who discussed it, with what doubts), email by audience, price and volume, compared with past releases.</span></div>
  <div><b>07:00 daily</b><span>One-screen digest to PR / IR: mood counted per person, new questions, facts being misquoted, safety flags.</span></div>
  <div><b>Any time</b><span>Alert only when the rule fires (volume spike + people asking the company to respond). Goes to IR + counsel.</span></div>
+ <div><b>CALMA day</b><span>War-room mode: hourly refresh on readout day, a live list of what investors and outlets ask, feeding IR's Q&amp;A.</span></div>
 </div>
 
 <h3>The daily digest PR would have received on Oct 29</h3>
 <div class="digest-doc">{digest_html}</div>
 <p class="note">Generated by <code>src/daily_digest.py</code> from the labeled data. It already runs on manual exports like this dataset; with licensed API access it runs every morning.</p>
+
+<h3>Later, when the volume is there</h3>
+<ul class="cols">
+ <li><b>Journalists.</b> When outreach grows beyond a few pitches a week, the same labeling can help rank PR's hand-curated journalist list (recent coverage of Alzheimer's and neurodegenerative disease, role, audience) and track who picks up each release.</li>
+ <li><b>Investor conversations.</b> Transcripts of investor calls, if they exist and with consent, could show which questions repeat before and after each release.</li>
+</ul>
 
 <h3>What larger companies do, and where IGC can be different</h3>
 <ul class="cols">
@@ -177,4 +189,11 @@ A local model is an option at near-zero cost per post: {sft_sentence()}</p>
  <li>Monthly human check of ~100 labels; every number carries its sample size.</li>
 </ul>
 
+<h3>Plan and ask</h3>
+<div class="plan">
+ <div><b>Next release</b><span>Run the 72 h scorecard by hand on IGC's next release (newswire report + email stats + social export). PR checks 100 labels.</span></div>
+ <div><b>Through CALMA readout</b><span>Daily digest from manual exports; war-room mode ready for readout day; scorecard for the readout release.</span></div>
+ <div><b>After</b><span>Licensed StockTwits access and newswire report export; scheduled runs; journalist scoring once outreach scales.</span></div>
+</div>
+<p class="big">The ask: ACCESS Newswire pickup reports for past releases, a StockTwits data license, and two hours a week from PR to check labels.</p>
 <details class="sources"><summary>Sources for this section</summary><ul>{src}</ul></details>"""

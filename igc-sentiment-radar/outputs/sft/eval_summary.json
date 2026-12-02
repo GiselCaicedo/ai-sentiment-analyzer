@@ -1,0 +1,59 @@
+{
+  "base": {
+    "model": "base",
+    "base": "Qwen/Qwen2.5-1.5B-Instruct",
+    "vs_claude_sentiment": {
+      "n": 186,
+      "accuracy": 0.548,
+      "f1_macro": 0.517
+    },
+    "vs_teacher": {
+      "n": 186,
+      "accuracy": 0.543,
+      "f1_macro": 0.517
+    },
+    "pred_distribution": {
+      "Neutral": 118,
+      "Bearish": 40,
+      "Bullish": 28
+    }
+  },
+  "stage1_smoke": {
+    "model": "stage1_smoke",
+    "base": "Qwen/Qwen2.5-1.5B-Instruct",
+    "vs_claude_sentiment": {
+      "n": 186,
+      "accuracy": 0.543,
+      "f1_macro": 0.543
+    },
+    "vs_teacher": {
+      "n": 186,
+      "accuracy": 0.548,
+      "f1_macro": 0.546
+    },
+    "pred_distribution": {
+      "Bullish": 97,
+      "Neutral": 49,
+      "Bearish": 40
+    }
+  },
+  "stage1": {
+    "model": "stage1",
+    "base": "Qwen/Qwen2.5-1.5B-Instruct",
+    "vs_claude_sentiment": {
+      "n": 186,
+      "accuracy": 0.581,
+      "f1_macro": 0.582
+    },
+    "vs_teacher": {
+      "n": 186,
+      "accuracy": 0.591,
+      "f1_macro": 0.593
+    },
+    "pred_distribution": {
+      "Bullish": 81,
+      "Neutral": 62,
+      "Bearish": 43
+    }
+  }
+}

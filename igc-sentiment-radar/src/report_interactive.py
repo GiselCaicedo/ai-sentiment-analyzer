@@ -150,16 +150,18 @@ def early_warning(ew: dict, df: pd.DataFrame) -> str:
 <div class="ew-grid">
  <article class="ew-card"><header>Oct 13 · alert</header>
   <p><b>{d13['n']} comments</b>, but {d13['releases']} are reposts of the PRISM release. Of the {d13['organic']} organic ones,
-  {top13.iat[0]} come from {escape(top13.index[0])}. Volume {d13['volume_x']}× baseline, {d13['escalate']} requests for the company to speak.</p></article>
+  {top13.iat[0]} come from {escape(top13.index[0])}. Volume {d13['volume_x']}× baseline, {d13['escalate']} requests for the company to speak.</p>
+  <p class="verdict">Reading: a loud reaction to the price dipping on good news. Worth a look, no action needed.</p></article>
  <article class="ew-card hot"><header>Oct 29 · alert</header>
   <p><b>{d29['organic']} organic comments, {d29['volume_x']}× the baseline</b>, from {d29['authors']} authors,
   the day the price printed an intraday low of ${d29['low']:.2f} on {d29['share_volume_x']}× normal share volume.
   {int(d29['doubt_share'] * 100)}% of them carry doubt; {d29['escalate']} ask the company to respond. Main themes: {escape(themes)}.</p>
-  <ul class="ew-quotes">{quotes}</ul></article>
+  <ul class="ew-quotes">{quotes}</ul>
+  <p class="verdict">Reading: the only day in six weeks where investors explicitly asked management to speak.</p></article>
 </div>
-<div class="digest"><span class="kicker">What the radar would have sent that evening (generated from the data above)</span>
+<div class="digest"><span class="kicker">What the radar would have sent Ram that evening (generated from the data above)</span>
 <p><b>Oct 29 · Investor chatter alert.</b> {d29['organic']} comments, {d29['volume_x']}× normal, after the intraday drop to ${d29['low']:.2f}.
-{d29['escalate']} investors ask the company to comment.
+{d29['escalate']} investors ask the company to comment; one narrative reads the drop as a leak of bad trial results; the same text appeared on two platforms.
 Suggested: IR and counsel decide whether a holding statement is appropriate. Sentiment itself is split ({d29['bull']} bullish / {d29['bear']} bearish).</p></div>
 <p class="note"><b>How honest is this?</b> The data has dates, not times, so this is a day-level replay, not a live alert.
 The rule (alert = organic volume ≥ {rule['alert_volume_x']:.0f}× baseline, at least {rule['alert_min_organic']} organic comments, and ≥ {rule['alert_min_escalate']} escalations or ≥ {int(rule['alert_min_doubt_share'] * 100)}% doubt)
