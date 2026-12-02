@@ -1,0 +1,6 @@
+# data and results stay local (real usernames, internal metrics)
+data/
+outputs/
+.venv*/
+__pycache__/
+.env
