@@ -21,10 +21,14 @@ EVENTS = [
     ("2026-10-26", "Proxy: item 4, 5M-share grant", "corporate", "ID 108"),
     ("2026-10-29", "Intraday flash crash to ~$0.08", "market", "IDs 129-152"),
     ("2026-11-05", "PR: Canadian patent for IGC-AD1", "press_release", "IDs 181-182"),
+    ("2026-11-09", "PR: Q3 2026 results", "press_release", "Yahoo Finance RSS"),
+    ("2026-11-18", "PR: CALMA dosing complete", "press_release", "Yahoo Finance RSS"),
+    ("2026-11-23", "PR: Ascendiant target raised", "press_release", "Yahoo Finance RSS"),
 ]
 
 
-def fetch_prices(start: str = "2026-08-01", end: str = "2026-12-02") -> pd.DataFrame:
+def fetch_prices(start: str = "2026-08-01", end: str | None = None) -> pd.DataFrame:
+    end = end or str(pd.Timestamp.today().date())  # exclusive: today is still trading
     raw = yf.download("IGC", start=start, end=end, progress=False, auto_adjust=False)
     if raw.empty:
         raise RuntimeError("yfinance returned no rows for IGC")

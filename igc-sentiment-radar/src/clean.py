@@ -36,7 +36,11 @@ def main() -> None:
     df["release_repost"] = (df["Type"].eq("News repost") | df["Comment"].str.contains(pat)) & df["Type"].ne("Opinion")
 
     model = SentenceTransformer(EMBED_MODEL)
-    emb = model.encode(df["Comment"].tolist(), normalize_embeddings=True, show_progress_bar=False)
+    # The master is encoded on its own: batch padding changes the floats slightly, and UMAP/BERTopic
+    # on the master must not change when rows from other sources are added.
+    is_master = df["origin"] == "luis_master"
+    emb = np.vstack([model.encode(df.loc[mask, "Comment"].tolist(), normalize_embeddings=True, show_progress_bar=False)
+                     for mask in (is_master, ~is_master) if mask.any()])
     np.save(INTERIM / "embeddings.npy", emb)
     sim = emb @ emb.T
     group = np.arange(len(df))

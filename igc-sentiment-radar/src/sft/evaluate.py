@@ -56,6 +56,7 @@ def main() -> None:
         model = PeftModel.from_pretrained(model, args.adapter).eval()
 
     df = pd.read_csv(ROOT / "outputs" / "labeled_comments.csv")
+    df = df[df["origin"] == "luis_master"].reset_index(drop=True)  # held-out test set
     prompts = [prompt(IGC_INSTRUCTION, t) for t in df["Comment"].astype(str)]
     answers = []
     for i in range(0, len(prompts), 16):

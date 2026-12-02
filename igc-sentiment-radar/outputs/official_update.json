@@ -1,0 +1,169 @@
+{
+  "cash": [
+    {
+      "end": "2026-06-30",
+      "value": 331000,
+      "form": "10-Q",
+      "filed": "2026-08-14"
+    },
+    {
+      "end": "2026-09-30",
+      "value": 377000,
+      "form": "10-Q",
+      "filed": "2026-11-06"
+    }
+  ],
+  "shares_outstanding": [
+    {
+      "end": "2026-08-05",
+      "value": 103384008,
+      "form": "10-Q",
+      "filed": "2026-08-14"
+    },
+    {
+      "end": "2026-11-03",
+      "value": 116687169,
+      "form": "10-Q",
+      "filed": "2026-11-06"
+    }
+  ],
+  "operating_cash_flow_2026_ytd": {
+    "end": "2026-09-30",
+    "value": -3990000
+  },
+  "trial": {
+    "nct": "NCT05543681",
+    "status": "ACTIVE_NOT_RECRUITING",
+    "has_results": false,
+    "primary_completion": "2026-11",
+    "last_update": "2026-09-30"
+  },
+  "releases_after_master": [
+    {
+      "date": "2026-11-09",
+      "title": "IGC Pharma Reports Third Quarter 2026 Financial Results and Provides Business Update",
+      "link": "https://finance.yahoo.com/healthcare/articles/igc-pharma-reports-third-quarter-130000195.html?.tsrc=rss",
+      "price": {
+        "close_before": 0.2,
+        "close_after": 0.18,
+        "change_pct": -10.0,
+        "volume_x_day0": 0.9
+      }
+    },
+    {
+      "date": "2026-11-18",
+      "title": "IGC Pharma Completes Dosing in Phase 2 CALMA Trial of IGC-AD1 for Agitation in Alzheimer's Dementia",
+      "link": "https://finance.yahoo.com/healthcare/articles/igc-pharma-completes-dosing-phase-130000198.html?.tsrc=rss",
+      "price": {
+        "close_before": 0.19,
+        "close_after": 0.17,
+        "change_pct": -10.5,
+        "volume_x_day0": 1.8
+      }
+    },
+    {
+      "date": "2026-11-23",
+      "title": "Ahead of Phase 2 CALMA Topline Readout, Ascendiant Capital Markets Raises IGC Pharma Price Target to $6.25",
+      "link": "https://finance.yahoo.com/healthcare/articles/ahead-phase-2-calma-topline-183000830.html?.tsrc=rss",
+      "price": {
+        "close_before": 0.17,
+        "close_after": 0.19,
+        "change_pct": 11.8,
+        "volume_x_day0": 0.8
+      }
+    }
+  ],
+  "price_since_master": {
+    "from": "2026-11-05",
+    "close_from": 0.19,
+    "to": "2026-12-01",
+    "close_to": 0.21
+  },
+  "short_by_month": [
+    {
+      "month": "2026-09",
+      "days": 21,
+      "share": 0.331
+    },
+    {
+      "month": "2026-10",
+      "days": 22,
+      "share": 0.309
+    },
+    {
+      "month": "2026-11",
+      "days": 20,
+      "share": 0.406
+    },
+    {
+      "month": "2026-12",
+      "days": 1,
+      "share": 0.317
+    }
+  ],
+  "new_posts": {
+    "n": 19,
+    "from": "2026-09-01",
+    "to": "2026-11-23",
+    "after_master": 6,
+    "reposts": 18,
+    "accounts": 7,
+    "by_label": {
+      "Neutral": 14,
+      "Bullish": 5
+    }
+  },
+  "collect_log": {
+    "collected_at": "2026-12-02T15:08:36+00:00",
+    "sources": {
+      "bluesky": {
+        "status": "ok (first page per query, no pagination)",
+        "rows": 19
+      },
+      "mastodon": {
+        "status": "ok",
+        "rows": 0
+      },
+      "reddit": {
+        "status": "SourceError: HTTP 403",
+        "rows": 0
+      },
+      "google_news": {
+        "status": "ok",
+        "rows": 20
+      },
+      "yahoo_news": {
+        "status": "ok",
+        "rows": 6
+      },
+      "sec_filings": {
+        "status": "ok",
+        "rows": 5
+      },
+      "trial": {
+        "status": "ok",
+        "rows": 1
+      },
+      "europe_pmc": {
+        "status": "ok",
+        "rows": 55
+      },
+      "finra_short": {
+        "status": "ok",
+        "rows": 66
+      },
+      "stocktwits": {
+        "status": "HTTP 403",
+        "rows": 0
+      },
+      "gdelt": {
+        "status": "HTTP 429",
+        "rows": 0
+      },
+      "sec_fulltext": {
+        "status": "HTTP 403",
+        "rows": 0
+      }
+    }
+  }
+}

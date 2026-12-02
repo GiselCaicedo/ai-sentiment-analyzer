@@ -8,7 +8,7 @@ from pathlib import Path
 
 SRC = Path(__file__).resolve().parent
 STEPS = ["build_dataset.py", "clean.py", "teacher.py", "hf_models.py", "analysis.py",
-         "narratives.py", "early_warning.py", "daily_digest.py", "release_impact.py", "agents.py", "report.py"]
+         "narratives.py", "early_warning.py", "daily_digest.py", "release_impact.py", "official_update.py", "november.py", "agents.py", "report.py"]
 API_STEPS = {"teacher.py", "agents.py"}
 
 

@@ -95,3 +95,28 @@
 - Versión 3 (7 slides): se integraron los mockups de GPT (portada «Who is the market?», tarjeta de comunicados en la slide 4, flujo en la slide 6), todos marcados como «Concept mockup». El war room quedó fuera hasta regenerarlo: su escala (3.000 comentarios/hora) y «Enrollment pace ↓» contradicen los datos. Prompts nuevos 1b (resumen web) y 4b (war room corregido) en `gpt_image_prompts.md`.
 - Versión 4 (la vigente): `outputs/deck_david/IGC_Investor_Radar.pptx`, 8 slides armadas sobre la plantilla de PRISM_2.0_Proposal (el estilo que le gustó a David), con logos de IGC, los mockups de GPT y capturas reales del prototipo. Se arma con `plan_prism.json` → `armar.py` → `post_prism.py`. Se quitó «CEOs pay…» porque el público es un CEO.
 - Versión 5 (la vigente): `outputs/deck_david/IGC_Investor_Radar_v5.pptx`, 8 slides. De PRISM 2.0 solo se tomaron la portada, el header en degradado y los colores; el contenido sale de la biblioteca (Timeline Infographics + List Infographics). Se arma con `plan_v5.json` → `armar.py` → `post_v5.py`. Los anillos de la slide 2 están dibujados con los porcentajes reales (80/23/67).
+
+## Segunda ronda: más fuentes y datos actualizados (2026-12-02)
+**Hecho**
+- `src/collect_open.py`: Bluesky (primera página por búsqueda), Mastodon, Reddit, RSS de Google News y Yahoo Finance, SEC EDGAR (presentaciones y cifras XBRL), ClinicalTrials.gov, FINRA (volumen corto) y Europe PMC. Estado por fuente en `data/raw/collect_log.json`.
+- `data/social_all.csv`: 205 filas (186 `luis_master` + 19 `bluesky_api`). De los 19, 18 son reposts de noticias y 6 son posteriores al 5-nov; ninguno es una opinión clara. Los etiquetó Claude Code (no hay `ANTHROPIC_API_KEY`); el origen guardado dice 2026-12-01 aunque se hicieron el 2-dic.
+- `src/official_update.py` → `outputs/official_update.json` y sección 10 del reporte (`src/report_update.py`).
+- Los puntajes y la comparación de modelos se calculan solo sobre los 186 del master.
+- Hallazgo: caja de $377k al 30-sep ($331k al 30-jun) y acciones en circulación de 103,4 M a 116,7 M (+12,9 %). El memo cambió: ya no recomienda pedir a Yahoo que corrija la cifra de caja.
+
+**Problemas (no se rodeó ningún bloqueo)**
+- StockTwits: el script volvió a recibir 403. Una prueba de disponibilidad con curl recibió 200, pero no se usó ni se guardó: cambiar de cliente sería rodear el bloqueo. Reddit 403, GDELT 429, EDGAR full-text 403.
+- Bluesky: una corrida que paginaba recibió 403; se usa solo la primera página. Para `$IGC` hay más resultados sin recolectar.
+- Europe PMC: 55 resultados sin revisar, no se usan en el reporte.
+
+**Noviembre, leído en pantalla con la sesión de Gisel (2026-12-02)**
+- A pedido de Gisel se leyeron las páginas visibles de StockTwits (96), Yahoo Finance (14) y X (6), del 6-nov al 1-dic, en el navegador integrado. Sin API internas. Reddit quedó bloqueado en ese navegador; Bluesky no se usó.
+- `data/raw/browser_nov.csv`, IDs 2001-2116, `origin` = stocktwits_browser / yahoo_browser / x_browser. Las etiquetas las escribió Claude Code. `social_all.csv` tiene ahora 321 filas.
+- `src/november.py` → `outputs/november.json`; sección 10 del reporte. Por comentario: −8,9 (n=146) a +38,7 (n=95); un voto por autor: +29,0 a +28,6; sin el autor más activo de noviembre: −2,2 (n=65).
+- X: la búsqueda de `$IGC` trae sobre todo un token cripto ajeno y spam; no se guardó. En X la búsqueda puede estar incompleta.
+- La comparación no es del todo pareja: el master es una muestra a mano; noviembre es el flujo visible completo de StockTwits.
+
+**Pendiente**
+- Revisar los términos de StockTwits, Yahoo y X antes de repetir esta lectura o automatizarla; la vía estable es la licencia.
+- Los decks de `outputs/deck_david/` no se actualizaron.
+- SFT: no se reentrenó. Candidatos vistos en Hugging Face (sin descargar ni revisar): `ElKulako/stocktwits-emoji` y copias recientes de `TimKoornstra/financial-tweets-sentiment` y `NOSIBLE/financial-sentiment`.

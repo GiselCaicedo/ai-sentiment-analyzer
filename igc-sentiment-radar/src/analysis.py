@@ -150,8 +150,17 @@ def main() -> None:
     df = load()
     bear_by_author = df[df["Claude Sentiment"] == "Bearish"].groupby("user_key").size().sort_values(ascending=False)
     top2 = bear_by_author.index[:2].tolist()
-    names = anonymize(df)
+    master = df[df["origin"] == "luis_master"]
+    names = anonymize(master)  # letters are fixed by the master; authors seen later get their own labels
+    later = df[~df["user_key"].isin(names)].drop_duplicates("user_key")
+    for i, r in enumerate(later.itertuples(), 1):
+        names[r.user_key] = r.User if r.quien_habla in COMPANY_OR_MEDIA else f"New author {i}"
     df["author_anon"] = df["user_key"].map(names)
+    # Personal Bluesky accounts get their own labels, so the master's Author A, B, ... never shift.
+    personal = df.loc[df["User"].str.endswith(".bsky.social"), "user_key"].unique()
+    bsky_names = {k: f"Bluesky account {i}" for i, k in enumerate(personal, 1)}
+    df["author_anon"] = df["user_key"].map(bsky_names).fillna(df["author_anon"])
+    everything, df = df, df[df["origin"] == "luis_master"].copy()  # only the master has Claude Sentiment
     metrics = {
         "n_comments": len(df), "n_authors": int(df.user_key.nunique()),
         "date_min": str(df.Date.min())[:10], "date_max": str(df.Date.max())[:10],
@@ -180,7 +189,8 @@ def main() -> None:
             "Claude Sentiment", "tema", "tema_name", "quien_habla", "polaridad", "teacher_label", "duda",
             "ironia", "evidencia", "evidencia_start", "accion_sugerida", "teacher_source", "teacher_valid",
             "finbert_label", "stocktwits_label", "stocktwits_p_bull", "hedge", "hedge_p", "irony", "irony_p"]
-    df[cols].to_csv(OUTPUTS / "labeled_comments.csv", index=False)
+    everything[cols].to_csv(OUTPUTS / "labeled_comments.csv", index=False)
+    everything[everything["origin"] != "luis_master"].to_csv(INTERIM / "analysis_new.csv", index=False)
     df.to_csv(INTERIM / "analysis_full.csv", index=False)  # includes real handles; not for distribution
     print(json.dumps({k: metrics[k] for k in ["verified", "aggregation_claude", "aggregation_teacher",
                                               "top2_bearish_authors_anon"]}, indent=1))

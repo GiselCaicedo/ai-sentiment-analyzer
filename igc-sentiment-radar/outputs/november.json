@@ -1,0 +1,513 @@
+{
+  "before": {
+    "from": "2026-09-28",
+    "to": "2026-11-05",
+    "posts": 186,
+    "opinions": 146,
+    "authors": 38,
+    "per_comment": {
+      "score": -8.9,
+      "bull": 51,
+      "bear": 61,
+      "n": 146
+    },
+    "one_vote_per_author": {
+      "score": 29.0,
+      "bull": 20,
+      "bear": 11,
+      "n": 38
+    },
+    "weighted": 34.3,
+    "without_top2_bears": {
+      "score": 51.6,
+      "bull": 47,
+      "bear": 15,
+      "n": 90
+    },
+    "without_top_author": {
+      "author": "Author A",
+      "score": 28.8,
+      "bull": 47,
+      "bear": 26,
+      "n": 103
+    },
+    "by_medium": {
+      "StockTwits": {
+        "score": 27.0,
+        "bull": 40,
+        "bear": 23,
+        "n": 83
+      },
+      "X": {
+        "score": 100.0,
+        "bull": 2,
+        "bear": 0,
+        "n": 3
+      },
+      "Yahoo Finance": {
+        "score": -61.7,
+        "bull": 9,
+        "bear": 38,
+        "n": 60
+      }
+    },
+    "top_authors": [
+      {
+        "author": "Author A",
+        "n": 43,
+        "share": 29.5,
+        "score": -79.5,
+        "bull": 4,
+        "bear": 35
+      },
+      {
+        "author": "Author B",
+        "n": 21,
+        "share": 14.4,
+        "score": 77.8,
+        "bull": 16,
+        "bear": 2
+      },
+      {
+        "author": "Author C",
+        "n": 13,
+        "share": 8.9,
+        "score": -100.0,
+        "bull": 0,
+        "bear": 11
+      },
+      {
+        "author": "Author E",
+        "n": 8,
+        "share": 5.5,
+        "score": -20.0,
+        "bull": 2,
+        "bear": 3
+      },
+      {
+        "author": "Author F",
+        "n": 7,
+        "share": 4.8,
+        "score": -100.0,
+        "bull": 0,
+        "bear": 2
+      },
+      {
+        "author": "Author D",
+        "n": 5,
+        "share": 3.4,
+        "score": 100.0,
+        "bull": 3,
+        "bear": 0
+      }
+    ],
+    "doubt": 39,
+    "asks": 24,
+    "themes": {
+      "CALMA clinical efficacy": {
+        "score": 66.7,
+        "bull": 15,
+        "bear": 3,
+        "n": 27,
+        "doubt": 10
+      },
+      "Cash / dilution": {
+        "score": -100.0,
+        "bull": 0,
+        "bear": 5,
+        "n": 10,
+        "doubt": 5
+      },
+      "Management": {
+        "score": -81.8,
+        "bull": 1,
+        "bear": 10,
+        "n": 12,
+        "doubt": 3
+      },
+      "Other": {
+        "score": null,
+        "bull": 0,
+        "bear": 0,
+        "n": 1,
+        "doubt": 0
+      },
+      "Price / trading": {
+        "score": -15.1,
+        "bull": 31,
+        "bear": 42,
+        "n": 91,
+        "doubt": 21
+      },
+      "Regulation / IP / listing": {
+        "score": 33.3,
+        "bull": 2,
+        "bear": 1,
+        "n": 3,
+        "doubt": 0
+      },
+      "Safety": {
+        "score": 100.0,
+        "bull": 2,
+        "bear": 0,
+        "n": 2,
+        "doubt": 0
+      }
+    }
+  },
+  "after": {
+    "from": "2026-11-06",
+    "to": "2026-12-01",
+    "posts": 116,
+    "opinions": 95,
+    "authors": 23,
+    "per_comment": {
+      "score": 38.7,
+      "bull": 52,
+      "bear": 23,
+      "n": 95
+    },
+    "one_vote_per_author": {
+      "score": 28.6,
+      "bull": 9,
+      "bear": 5,
+      "n": 23
+    },
+    "weighted": 33.7,
+    "without_top2_bears": {
+      "score": 71.9,
+      "bull": 49,
+      "bear": 8,
+      "n": 77
+    },
+    "without_top_author": {
+      "author": "Author B",
+      "score": -2.2,
+      "bull": 22,
+      "bear": 23,
+      "n": 65
+    },
+    "by_medium": {
+      "StockTwits": {
+        "score": 40.3,
+        "bull": 47,
+        "bear": 20,
+        "n": 81
+      },
+      "Yahoo Finance": {
+        "score": 25.0,
+        "bull": 5,
+        "bear": 3,
+        "n": 14
+      }
+    },
+    "top_authors": [
+      {
+        "author": "Author B",
+        "n": 30,
+        "share": 31.6,
+        "score": 100.0,
+        "bull": 30,
+        "bear": 0
+      },
+      {
+        "author": "Author C",
+        "n": 14,
+        "share": 14.7,
+        "score": -85.7,
+        "bull": 1,
+        "bear": 13
+      },
+      {
+        "author": "Author O",
+        "n": 9,
+        "share": 9.5,
+        "score": 100.0,
+        "bull": 7,
+        "bear": 0
+      },
+      {
+        "author": "New author 14",
+        "n": 6,
+        "share": 6.3,
+        "score": null,
+        "bull": 0,
+        "bear": 0
+      },
+      {
+        "author": "Author A",
+        "n": 4,
+        "share": 4.2,
+        "score": 0.0,
+        "bull": 2,
+        "bear": 2
+      },
+      {
+        "author": "Author J",
+        "n": 4,
+        "share": 4.2,
+        "score": -33.3,
+        "bull": 1,
+        "bear": 2
+      }
+    ],
+    "doubt": 27,
+    "asks": 13,
+    "themes": {
+      "CALMA clinical efficacy": {
+        "score": 90.0,
+        "bull": 19,
+        "bear": 1,
+        "n": 24,
+        "doubt": 10
+      },
+      "Cash / dilution": {
+        "score": -100.0,
+        "bull": 0,
+        "bear": 1,
+        "n": 1,
+        "doubt": 1
+      },
+      "Management": {
+        "score": 0.0,
+        "bull": 2,
+        "bear": 2,
+        "n": 4,
+        "doubt": 3
+      },
+      "Other": {
+        "score": -100.0,
+        "bull": 0,
+        "bear": 1,
+        "n": 4,
+        "doubt": 0
+      },
+      "Price / trading": {
+        "score": 26.5,
+        "bull": 31,
+        "bear": 18,
+        "n": 62,
+        "doubt": 13
+      }
+    }
+  },
+  "top2_bears": [
+    "Author A",
+    "Author C"
+  ],
+  "authors_in_both": 10,
+  "loudest_before_now": {
+    "score": 0.0,
+    "bull": 2,
+    "bear": 2,
+    "n": 4
+  },
+  "tag_check": {
+    "bullish_tag": 55,
+    "neutral_text": 10
+  },
+  "finbert_vs_teacher": {
+    "n": 116,
+    "accuracy": 0.474,
+    "f1_macro": 0.394
+  },
+  "alerts": {
+    "days": 21,
+    "ALERT": [
+      "2026-11-12"
+    ],
+    "watch": [
+      "2026-11-09",
+      "2026-11-11",
+      "2026-11-13",
+      "2026-11-18",
+      "2026-12-01"
+    ]
+  },
+  "releases": [
+    {
+      "date": "2026-11-09",
+      "title": "Q3 2026 results",
+      "posts": 21,
+      "reposts": 1,
+      "score": 0.0,
+      "bull": 8,
+      "bear": 8,
+      "n": 19,
+      "top_author": "Author B",
+      "top_author_n": 5,
+      "asks": 5,
+      "price": {
+        "close_before": 0.2,
+        "close_after": 0.18,
+        "change_pct": -10.0,
+        "volume_x_day0": 0.9
+      }
+    },
+    {
+      "date": "2026-11-18",
+      "title": "CALMA dosing complete",
+      "posts": 28,
+      "reposts": 4,
+      "score": 28.6,
+      "bull": 9,
+      "bear": 5,
+      "n": 21,
+      "top_author": "Author B",
+      "top_author_n": 5,
+      "asks": 1,
+      "price": {
+        "close_before": 0.19,
+        "close_after": 0.17,
+        "change_pct": -10.5,
+        "volume_x_day0": 1.8
+      }
+    },
+    {
+      "date": "2026-11-23",
+      "title": "Analyst target raised to $6.25",
+      "posts": 23,
+      "reposts": 4,
+      "score": 69.2,
+      "bull": 11,
+      "bear": 2,
+      "n": 16,
+      "top_author": "Author B",
+      "top_author_n": 5,
+      "asks": 1,
+      "price": {
+        "close_before": 0.17,
+        "close_after": 0.19,
+        "change_pct": 11.8,
+        "volume_x_day0": 0.8
+      }
+    }
+  ],
+  "weekly": [
+    {
+      "week": "2026-11-02",
+      "score": 100.0,
+      "bull": 2,
+      "bear": 0,
+      "n": 2
+    },
+    {
+      "week": "2026-11-09",
+      "score": 13.0,
+      "bull": 13,
+      "bear": 10,
+      "n": 27
+    },
+    {
+      "week": "2026-11-16",
+      "score": 44.4,
+      "bull": 13,
+      "bear": 5,
+      "n": 30
+    },
+    {
+      "week": "2026-11-23",
+      "score": 41.2,
+      "bull": 12,
+      "bear": 5,
+      "n": 20
+    },
+    {
+      "week": "2026-11-30",
+      "score": 60.0,
+      "bull": 12,
+      "bear": 3,
+      "n": 16
+    }
+  ],
+  "asks": [
+    {
+      "ID": 2009,
+      "Date": "2026-11-09",
+      "Medium": "StockTwits",
+      "author_anon": "Author AJ",
+      "tema_name": "Price / trading",
+      "evidencia": "so why the price is still down?"
+    },
+    {
+      "ID": 2011,
+      "Date": "2026-11-10",
+      "Medium": "StockTwits",
+      "author_anon": "Author C",
+      "tema_name": "Cash / dilution",
+      "evidencia": "So they diluted 25 million last QTR!"
+    },
+    {
+      "ID": 2015,
+      "Date": "2026-11-11",
+      "Medium": "Yahoo Finance",
+      "author_anon": "New author 10",
+      "tema_name": "CALMA clinical efficacy",
+      "evidencia": "when the phase 2 trail results will be released"
+    },
+    {
+      "ID": 2017,
+      "Date": "2026-11-12",
+      "Medium": "StockTwits",
+      "author_anon": "New author 11",
+      "tema_name": "CALMA clinical efficacy",
+      "evidencia": "is there a specific date when the data will be released?"
+    },
+    {
+      "ID": 2027,
+      "Date": "2026-11-13",
+      "Medium": "StockTwits",
+      "author_anon": "Author B",
+      "tema_name": "Price / trading",
+      "evidencia": "I\u2019m bullish but don\u2019t understand"
+    },
+    {
+      "ID": 2028,
+      "Date": "2026-11-13",
+      "Medium": "StockTwits",
+      "author_anon": "Author N",
+      "tema_name": "Management",
+      "evidencia": "they are continually pushing off data lock and results"
+    },
+    {
+      "ID": 2029,
+      "Date": "2026-11-13",
+      "Medium": "StockTwits",
+      "author_anon": "Author B",
+      "tema_name": "Management",
+      "evidencia": "they need a positive PR soon"
+    },
+    {
+      "ID": 2033,
+      "Date": "2026-11-15",
+      "Medium": "StockTwits",
+      "author_anon": "Author H",
+      "tema_name": "Management",
+      "evidencia": "trust is an issue with this company"
+    },
+    {
+      "ID": 2035,
+      "Date": "2026-11-16",
+      "Medium": "StockTwits",
+      "author_anon": "Author J",
+      "tema_name": "CALMA clinical efficacy",
+      "evidencia": "when are the results supposed to be out?"
+    },
+    {
+      "ID": 2067,
+      "Date": "2026-11-20",
+      "Medium": "StockTwits",
+      "author_anon": "Author C",
+      "tema_name": "CALMA clinical efficacy",
+      "evidencia": "Phase II results are gonna be Late!!!!"
+    },
+    {
+      "ID": 2098,
+      "Date": "2026-11-29",
+      "Medium": "StockTwits",
+      "author_anon": "Author AJ",
+      "tema_name": "Price / trading",
+      "evidencia": "when will something actually happen?"
+    }
+  ]
+}

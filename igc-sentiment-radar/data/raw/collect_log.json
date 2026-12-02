@@ -1,0 +1,53 @@
+{
+  "collected_at": "2026-12-02T15:08:36+00:00",
+  "sources": {
+    "bluesky": {
+      "status": "ok (first page per query, no pagination)",
+      "rows": 19
+    },
+    "mastodon": {
+      "status": "ok",
+      "rows": 0
+    },
+    "reddit": {
+      "status": "SourceError: HTTP 403",
+      "rows": 0
+    },
+    "google_news": {
+      "status": "ok",
+      "rows": 20
+    },
+    "yahoo_news": {
+      "status": "ok",
+      "rows": 6
+    },
+    "sec_filings": {
+      "status": "ok",
+      "rows": 5
+    },
+    "trial": {
+      "status": "ok",
+      "rows": 1
+    },
+    "europe_pmc": {
+      "status": "ok",
+      "rows": 55
+    },
+    "finra_short": {
+      "status": "ok",
+      "rows": 66
+    },
+    "stocktwits": {
+      "status": "HTTP 403",
+      "rows": 0
+    },
+    "gdelt": {
+      "status": "HTTP 429",
+      "rows": 0
+    },
+    "sec_fulltext": {
+      "status": "HTTP 403",
+      "rows": 0
+    }
+  }
+}

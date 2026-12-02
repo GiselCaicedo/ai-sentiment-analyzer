@@ -29,6 +29,7 @@ MIN_TOPIC = 4
 def fit_topics(df: pd.DataFrame) -> tuple[BERTopic, list[int]]:
     docs = df["text_core"].fillna("").tolist()
     emb = np.load(INTERIM / "embeddings.npy")
+    emb = emb[pd.read_csv(INTERIM / "clean.csv")["ID"].isin(df["ID"]).to_numpy()]  # rows analyzed here
     model = BERTopic(
         umap_model=UMAP(n_neighbors=5, n_components=5, min_dist=0.0, metric="cosine", random_state=SEED),
         hdbscan_model=HDBSCAN(min_cluster_size=MIN_TOPIC, metric="euclidean", prediction_data=True),

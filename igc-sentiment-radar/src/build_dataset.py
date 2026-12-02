@@ -45,6 +45,36 @@ def load_stocktwits(next_id: int) -> pd.DataFrame:
     return out
 
 
+BSKY_FIRST_ID = 1001  # own ID range, so teacher labels stay attached if StockTwits rows arrive later
+NEWS_LINK = r"accessnewswire|stocktitan|openpr|wsnext|thestreetreports|youtube|financial results"
+
+
+def load_bluesky() -> pd.DataFrame:
+    path = DATA / "raw" / "open_bluesky.csv"
+    if not path.exists():
+        return pd.DataFrame(columns=COLUMNS)
+    b = pd.read_csv(path).sort_values("created_at").reset_index(drop=True)
+    is_news = b["text"].str.contains(NEWS_LINK, case=False)
+    return pd.DataFrame({
+        "ID": range(BSKY_FIRST_ID, BSKY_FIRST_ID + len(b)), "Date": b["date"],
+        "Week Start (Mon)": week_start(b["date"]), "Medium": "Bluesky", "User": b["user"],
+        "Type": is_news.map({True: "News repost", False: "Opinion"}), "Platform Tag": "Unlabeled",
+        "Comment": b["text"], "Claude Sentiment": "", "Confidence": "", "Rationale": "",
+        "Link": b["link"], "origin": "bluesky_api"})
+
+
+def load_browser() -> pd.DataFrame:
+    """Posts after Nov 5 read on screen in the user's signed-in browser (StockTwits, Yahoo, X)."""
+    path = DATA / "raw" / "browser_nov.csv"
+    if not path.exists():
+        return pd.DataFrame(columns=COLUMNS)
+    b = pd.read_csv(path)
+    return pd.DataFrame({
+        "ID": b["ID"], "Date": b["date"], "Week Start (Mon)": week_start(b["date"]), "Medium": b["medium"],
+        "User": b["user"], "Type": b["type"], "Platform Tag": b["tag"], "Comment": b["text"],
+        "Claude Sentiment": "", "Confidence": "", "Rationale": "", "Link": b["link"], "origin": b["origin"]})
+
+
 def norm(text: str) -> str:
     return " ".join(str(text).lower().split())
 
@@ -53,7 +83,8 @@ def main() -> None:
     master = pd.read_csv(MASTER)
     master["origin"] = "luis_master"
     st = load_stocktwits(int(master["ID"].max()) + 1)
-    frames = [master[COLUMNS]] + ([st[COLUMNS]] if len(st) else [])
+    bsky = load_bluesky()
+    frames = [master[COLUMNS]] + [f[COLUMNS] for f in (st, bsky, load_browser()) if len(f)]
     allrows = pd.concat(frames, ignore_index=True)
     key = allrows["Comment"].map(norm) + "|" + allrows["User"].str.lower().str.lstrip("@") + "|" + allrows["Date"].astype(str)
     before = len(allrows)

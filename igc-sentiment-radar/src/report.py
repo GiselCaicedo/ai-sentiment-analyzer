@@ -11,6 +11,7 @@ import pandas as pd
 import report_charts as charts
 import report_interactive as interactive
 import report_radar as radar
+import report_update as update
 from common import DATA, INTERIM, OUTPUTS
 
 EXAMPLE_IDS = [77, 72, 109, 149, 146, 129, 148, 12, 174, 168, 39, 180]
@@ -205,7 +206,7 @@ def build() -> str:
 <h1>The negative mood is mostly two people</h1>
 <p class="dek">{m['n_comments']} public comments, {m['date_min']} to {m['date_max']}, from {m['n_authors']} authors
 (StockTwits {m['by_medium'].get('StockTwits', 0)}, Yahoo Finance {m['by_medium'].get('Yahoo Finance', 0)}, X {m['by_medium'].get('X', 0)}, Reddit {m['by_medium'].get('Reddit', 0)}).
-Counted per comment, sentiment looks split. Counted per person, most people lean bullish, and the doubt sits on insiders, cash and company silence, not on the drug.</p>
+Counted per comment, sentiment looks split. Counted per person, most people lean bullish, and the doubt sits on insiders, cash and company silence, not on the drug. <a href="#update">November update: per-comment mood jumped, per-person mood did not →</a></p>
 <nav class="toc" aria-label="Highlights"><a href="#finding"><b>Finding</b>45 of 56 bearish comments come from 2 people</a>
 <a href="#simulator"><b>Try it</b>Mute one voice and watch the market flip</a>
 <a href="#early"><b>Early warning</b>What the radar would have said on Oct 29</a>
@@ -276,12 +277,16 @@ The dedicated hedge model catches {doubt['hedge_model_flags']}. None of these mo
 {radar.section(md((OUTPUTS / "digests" / "2026-10-29.md").read_text(encoding="utf-8").replace("_", ""), df), json.loads((OUTPUTS / "release_impact.json").read_text(encoding="utf-8")))}
 </section>
 
-<section id="limits"><h2><span>10</span>Limitations</h2><ul class="limits">
-<li><b>Small sample.</b> {m['n_comments']} comments over 6 weeks; some week × medium cells have fewer than 5 comments. Reddit has 1. No new data could be added: StockTwits' API returned 403 to the script, and Reddit and the newswire returned 403/404. Coverage ends {m['date_max']}, four weeks before this meeting.</li>
+<section id="update"><h2><span>10</span>What changed since Nov 5</h2>
+{update.section()}
+</section>
+
+<section id="limits"><h2><span>11</span>Limitations</h2><ul class="limits">
+<li><b>Small sample.</b> {m['n_comments']} comments over 6 weeks; some week × medium cells have fewer than 5 comments. Reddit has 1. Sections 1–9 use only the {m['n_comments']} comments through {m['date_max']}. Section 10 adds posts through Dec 1, read on screen because the StockTwits and Reddit endpoints returned 403 to the script; no Reddit posts were added.</li>
 <li><b>Coverage is uneven.</b> The comments were collected by hand per platform and week, so volume differences partly reflect collection, not conversation.</li>
 <li><b>No human-validated labels yet.</b> «Claude Sentiment» was produced by an LLM. This pipeline's teacher labels were also written by Claude (through Claude Code, because no API key was available tonight) with the master labels visible, so their {v['teacher_vs_claude_label_agreement']:.0%} agreement is <i>not</i> independent confirmation. A person should label ~100 comments before these numbers are quoted outside the team.</li>
 <li><b>Authors are not people.</b> Two accounts posted the same text on two platforms (ID 129 and ID 148). Handles can be duplicated or coordinated.</li>
-<li><b>Events</b> are dated from reposts in the data (the IR site was unreachable). Price is yfinance daily data.</li>
+<li><b>Events</b> are dated from reposts in the data, and from the Yahoo Finance feed after Nov 5 (the IR site was unreachable). Price is yfinance daily data.</li>
 <li><b>Flags:</b> {m['flags']['near_dup']} near-duplicates (embedding cosine > 0.95), {m['flags']['release_repost']} release reposts and {m['flags']['no_text']} posts without text are kept but flagged in <code>labeled_comments.csv</code>.</li>
 </ul></section>
 <footer class="foot">Reproduce: <code>python src/run_all.py</code>. Data: <code>data/social_all.csv</code>, labels: <code>outputs/labeled_comments.csv</code>. Built {pd.Timestamp.today():%Y-%m-%d}.</footer>
